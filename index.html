@@ -199,7 +199,7 @@ function show(){
    song._hasLab=song.b.some(function(x){return x.k==='l'});song._hasNum=song.b.some(function(x){return !!x.num});
    var h='<article'+(song._hasNum?'':' class="nonum"')+'><h1><span class="n">'+song.n+'.</span>'+esc(song.t)+'</h1>';
    if(song.st)h+='<p class="sub">'+esc(song.st)+'</p>';
-   if(song.au)h+='<div class="aud"><p>&#127911; Muziki wa wimbo huu (bila maneno) — kutoka kitabu cha Kiingereza: <b>'+esc(song.au.t)+'</b> (Na. '+song.au.e+'). Imba pamoja nao kujifunza mtiririko wa wimbo.</p><audio controls preload="none" src="'+esc(song.au.u)+'"></audio></div>';
+   if(song.au)h+='<div class="aud"><p>&#127911; <b>Muziki wa wimbo</b> — imba pamoja nao.</p><audio controls preload="none" src="'+esc(song.au.u)+'"></audio></div>';
    if(S.chords){
     if(S.capo>0)h+='<span class="badge">Capo '+S.capo+'</span><p class="hint">Chords zinaonyesha umbo la kupiga ukiweka capo kwenye fret ya '+S.capo+'.</p>';
     else h+='<p class="hint">Chords za kawaida (bila capo). Chagua nafasi ya capo juu ili chords zibadilike.</p>';
