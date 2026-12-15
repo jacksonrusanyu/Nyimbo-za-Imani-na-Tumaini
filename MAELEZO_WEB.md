@@ -1,4 +1,4 @@
-# Nyimbo za Tumaini na Imani - Toleo la Web (maelezo)
+# Nyimbo za Imani na Tumaini - Toleo la Web (maelezo)
 
 ## 1. Faili zilizopo kwenye folda hii
 | Faili | Kazi |
@@ -7,6 +7,7 @@
 | `songs_lyrics_data.json` | **Data ya nyimbo** (maneno, vitenzi vya ubeti/kiitikio, chords). Hapa ndipo unarekebisha maneno au chords. |
 | `template.html` | Muundo wa ukurasa (muonekano na programu). `index.html` hutengenezwa kutoka hapa + data. |
 | `build_web.py` | Script ya kuunda upya `index.html` baada ya kubadilisha data. |
+| `cover-eagle.jpg` | Picha ya tai kutoka jalada la kitabu - usuli wa upau wa juu wenye vitufe. **Lazima ipakiwe pamoja na `index.html`.** (`cover.jpg` na `cover-top.jpg` hazitumiki tena; unaweza kuzifuta.) |
 | `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png` | Zinaruhusu simu kuiweka web hii kama app ("Add to Home screen") na kuifungua bila internet. |
 
 ## 2. Jinsi web page inavyofanya kazi
@@ -27,7 +28,7 @@ Ni faili za kawaida (static), hazihitaji server wala database. Njia rahisi, zote
 3. Kubadilisha jina au kutumia domain yako: Site settings -> Domain management.
 
 **B. GitHub Pages**
-1. Tengeneza repository mpya kwenye GitHub, pakia faili za folda `WEB` (au angalau `index.html`, `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png`).
+1. Tengeneza repository mpya kwenye GitHub, pakia faili za folda `WEB` (au angalau `index.html`, `cover-eagle.jpg`, `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png`).
 2. Settings -> Pages -> Source: `main` / root -> Save. Link: `https://jina-lako.github.io/jina-la-repo/`.
 
 **C. Cloudflare Pages / hosting yoyote (cPanel, n.k.)**
@@ -35,21 +36,16 @@ Pakia faili hizo kwenye folda ya `public_html` (au ya website). Hakuna usanidi m
 
 Muhimu: kupata "Add to Home screen" na kufanya kazi bila internet, link lazima iwe `https://` (Netlify na GitHub Pages zinatoa hiyo kiotomatiki). Kufungua `index.html` kwa kubofya mara mbili kwenye kompyuta pia kunafanya kazi, ila bila sehemu ya app.
 
-## 4. Jinsi ya kurekebisha nyimbo baadaye
-1. Fungua `songs_lyrics_data.json` kwa kihariri cha maandishi (VS Code / Notepad++).
-2. Kila wimbo una muundo huu:
-```json
-{ "num": 8, "title": "Ibada ya Asubuhi", "subtitle": null, "capo": 5,
-  "sections": [
-    { "type": "verse",  "label": "1", "lines": ["Namwendea Yesu kila asubuhi,", "..."],
-      "chords": [ [[0,"D","G"], [10,"G","C"]], [], ... ] },
-    { "type": "chorus", "label": "Kiitikio", "lines": ["..."] } ],
-  "notes": [], "credit": null }
-```
-   - `type`: `verse` (ubeti), `chorus` (kiitikio) au `other`.
-   - `chords` ni orodha moja kwa kila mstari wa `lines`. Kila chord ni `[nafasi, "chord ya capo ya kitabu", "chord ya kawaida"]`. **Nafasi** ni namba ya herufi kwenye mstari ambapo chord inaanzia (0 = herufi ya kwanza). Kwa mfano `[10,"G","C"]`: juu ya herufi ya 11 kuna chord C (kawaida; G ni umbo lake kwa capo ya kitabu). **Web hutumia chord ya kawaida (ya tatu)** na kuihamisha yenyewe kulingana na capo aliyochagua mtumiaji; hivyo ukirekebisha chord, rekebisha ya kawaida.
-3. Hifadhi, kisha endesha: `python build_web.py` (Python 3 inatosha). Itaandika upya `index.html`.
-4. Pakia tena `index.html` kwenye hosting. Kama unatumia Netlify/GitHub, buruta/pakia upya faili tu.
+## 4. Jinsi ya kurekebisha nyimbo baadaye (kupitia faili la Word)
+**Maneno na mpangilio wa nyimbo sasa vinatoka kwenye faili lako la Word: `F:\Song Book Project\Nyimbo_za_Tumaini_na_Imani.docx`.**
+1. Hariri faili hilo kwenye Word kama kawaida. Tumia mitindo (styles) iliyopo: `SongTitle` kwa jina la wimbo ("12. Jina"), `Verse` kwa ubeti (anza na "1." kisha Tab), `ChorusLabel` kwa "Kiitikio:", `Chorus` kwa maneno ya kiitikio, `SongNote` kwa maelezo.
+   - Kurudia kiitikio: andika maneno machache ya mwanzo ya kiitikio kisha "..." (au "…"), kwa mtindo wa `Chorus`. Web huyaonyesha kwa rangi hafifu kuonyesha ni marudio.
+   - Mstari mpya ndani ya ubeti: Shift+Enter.
+2. Hifadhi Word na uifunge.
+3. Endesha: `python build_web.py` ndani ya folda `WEB`. Itasoma Word, itaweka chords kutoka kitabu cha asili kwenye mistari yako, na kuandika upya `index.html`. Ripoti itaonyesha mistari mingapi imepata chords.
+4. Pakia `index.html` (na `sw.js` kama imebadilika) kwenye GitHub.
+
+**Kuhusu chords:** chords hazitoki kwenye Word - zinachukuliwa kutoka `songs_lyrics_data.json` (chords za kitabu cha asili) na kuwekwa kwenye mstari wako unaofanana nao kwa maneno. Usibadilishe faili hilo isipokuwa unataka kubadilisha chords. Mstari mpya usiokuwepo kitabuni hautapata chords.
 
 ## 5. Mambo ya kukagua kabla ya kuzindua (uaminifu wa data)
 Maneno yote yalitolewa moja kwa moja kutoka kwenye PDF ya asili na kulinganishwa neno kwa neno (maneno 7 tu kati ya takriban 1,700 mistari yalitofautiana, hasa nafasi kati ya maneno). Lakini kagua haya:

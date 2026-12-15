@@ -51813,5 +51813,11246 @@
    31,
    39
   ]
+ },
+ {
+  "num": 146,
+  "title": "Mlango ni Mwembamba",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 5,
+  "chord_stats": [
+   6,
+   6
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Mlango ni mwembamba, na njia imesonga",
+     "iendayo uzimani.",
+     "Mlango ni mwembamba, na njia imesonga",
+     "iendayo uzimani.",
+     "Ni mwembamba na njia imesonga,",
+     "iendayo, iendayo, iendayo uzimani."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "D",
+       "G"
+      ],
+      [
+       16,
+       "A",
+       "D"
+      ],
+      [
+       24,
+       "D",
+       "G"
+      ],
+      [
+       30,
+       "G",
+       "C"
+      ],
+      [
+       34,
+       "A",
+       "D"
+      ]
+     ],
+     [
+      [
+       2,
+       "Em",
+       "Am"
+      ],
+      [
+       5,
+       "D",
+       "G"
+      ],
+      [
+       9,
+       "A",
+       "D"
+      ],
+      [
+       13,
+       "D",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "G"
+      ],
+      [
+       16,
+       "A",
+       "D"
+      ],
+      [
+       24,
+       "D",
+       "G"
+      ],
+      [
+       30,
+       "G",
+       "C"
+      ],
+      [
+       34,
+       "A",
+       "D"
+      ]
+     ],
+     [
+      [
+       2,
+       "Em",
+       "Am"
+      ],
+      [
+       5,
+       "D",
+       "G"
+      ],
+      [
+       9,
+       "A",
+       "D"
+      ],
+      [
+       13,
+       "D",
+       "G"
+      ]
+     ],
+     [
+      [
+       9,
+       "A",
+       "D"
+      ],
+      [
+       16,
+       "D",
+       "G"
+      ],
+      [
+       22,
+       "G",
+       "C"
+      ],
+      [
+       26,
+       "A",
+       "D"
+      ]
+     ],
+     [
+      [
+       2,
+       "D",
+       "G"
+      ],
+      [
+       9,
+       "Em",
+       "Am"
+      ],
+      [
+       11,
+       "A",
+       "D"
+      ],
+      [
+       14,
+       "D",
+       "G"
+      ],
+      [
+       20,
+       "Em",
+       "Am"
+      ],
+      [
+       23,
+       "D",
+       "G"
+      ],
+      [
+       27,
+       "A",
+       "D"
+      ],
+      [
+       31,
+       "D",
+       "G"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 148,
+  "title": "Nakuja Upesi",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   25,
+   26
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Nakuja upesi, na ujira wangu,",
+     "kumpa kila mtu sawa na Neno langu.",
+     "Heri watakaokutwa wakihudumu.",
+     "Heri wasioniona na bado waamini."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       14,
+       "Dm",
+       "Fm"
+      ],
+      [
+       23,
+       "Em",
+       "Gm"
+      ]
+     ],
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       20,
+       "Em",
+       "Gm"
+      ],
+      [
+       30,
+       "Am",
+       "Cm"
+      ]
+     ],
+     [
+      [
+       9,
+       "Dm",
+       "Fm"
+      ],
+      [
+       12,
+       "G",
+       "B♭"
+      ],
+      [
+       24,
+       "Am",
+       "Cm"
+      ]
+     ],
+     [
+      [
+       10,
+       "Dm",
+       "Fm"
+      ],
+      [
+       21,
+       "G",
+       "B♭"
+      ],
+      [
+       29,
+       "Am",
+       "Cm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Kiitikio kinaonya juu ya wakati ujao,",
+     "wakati wa taabu ambayo haijawahi kuwako.",
+     "Kila watu, kila taifa, tutatikiswa-tikiswa,",
+     "sasa tunajiuliza \"Nani atasimama?\""
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       13,
+       "Em",
+       "Gm"
+      ],
+      [
+       18,
+       "C",
+       "E♭"
+      ],
+      [
+       33,
+       "Em",
+       "Gm"
+      ]
+     ],
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       17,
+       "Em",
+       "Gm"
+      ],
+      [
+       23,
+       "C",
+       "E♭"
+      ],
+      [
+       37,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "A♭"
+      ],
+      [
+       23,
+       "Am",
+       "Cm"
+      ]
+     ],
+     [
+      [
+       18,
+       "Am",
+       "Cm"
+      ],
+      [
+       26,
+       "G",
+       "B♭"
+      ],
+      [
+       30,
+       "Am",
+       "Cm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Kuna ishara muhimu, hii ni nafasi ya mwisho:",
+     "Jiandae! Jiandae! Tufani inakuja!",
+     "\"Jinsi gani tujiandae?\" Wazo potofu ni kwamba",
+     "twapaswa kusubiri kuomba, hadi Bwana arudi!"
+    ],
+    "chords": [
+     [],
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       12,
+       "Em",
+       "Gm"
+      ],
+      [
+       18,
+       "C",
+       "E♭"
+      ],
+      [
+       30,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       1,
+       "F",
+       "A♭"
+      ],
+      [
+       24,
+       "Am",
+       "Cm"
+      ]
+     ],
+     [
+      [
+       0,
+       "Dm",
+       "Fm"
+      ],
+      [
+       26,
+       "Am",
+       "Cm"
+      ],
+      [
+       37,
+       "G",
+       "B♭"
+      ],
+      [
+       40,
+       "Am",
+       "Cm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "\"Kwanini mwasimama hapa mkishangaa juu?",
+     "Mkitazamia kurudi kwa Bwana?",
+     "Kama mlivyomwona akienda atarudi.",
+     "Kwanini mwasimama, Mna kazi ya kufanya.\""
+    ],
+    "chords": [
+     [
+      [
+       1,
+       "Am",
+       "Cm"
+      ],
+      [
+       35,
+       "Dm",
+       "Fm"
+      ]
+     ],
+     [
+      [
+       5,
+       "Am",
+       "Cm"
+      ],
+      [
+       7,
+       "Em",
+       "Gm"
+      ],
+      [
+       9,
+       "Am",
+       "Cm"
+      ],
+      [
+       18,
+       "Dm",
+       "Fm"
+      ],
+      [
+       25,
+       "G",
+       "B♭"
+      ]
+     ],
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       30,
+       "Dm",
+       "Fm"
+      ]
+     ],
+     [
+      [
+       8,
+       "Am",
+       "Cm"
+      ],
+      [
+       13,
+       "Em",
+       "Gm"
+      ],
+      [
+       15,
+       "Am",
+       "Cm"
+      ],
+      [
+       28,
+       "Dm",
+       "Fm"
+      ],
+      [
+       35,
+       "G",
+       "B♭"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Nakuja upesi, na ujira wangu, …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       14,
+       "Dm",
+       "Fm"
+      ],
+      [
+       23,
+       "Em",
+       "Gm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "4",
+    "lines": [
+     "Upi ni utume? Lipi ni lengo kwenye huduma?",
+     "Ni kuonya watu juu ya taabu inayokuja.",
+     "Ni kuziinua fikra kwenye tumaini kwamba:",
+     "Yuaja, aja upesi, tukimaliza kazi."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       14,
+       "Em",
+       "Gm"
+      ],
+      [
+       19,
+       "C",
+       "E♭"
+      ],
+      [
+       37,
+       "Em",
+       "Gm"
+      ]
+     ],
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       15,
+       "Em",
+       "Gm"
+      ],
+      [
+       22,
+       "C",
+       "E♭"
+      ],
+      [
+       35,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "A♭"
+      ],
+      [
+       18,
+       "Am",
+       "Cm"
+      ]
+     ],
+     [
+      [
+       0,
+       "Dm",
+       "Fm"
+      ],
+      [
+       18,
+       "Am",
+       "Cm"
+      ],
+      [
+       26,
+       "G",
+       "B♭"
+      ],
+      [
+       31,
+       "Am",
+       "Cm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "5",
+    "lines": [
+     "Sasa kazi ya kweli ni inayotoka moyoni,",
+     "inaanza tunaposhirikiana na Mwokozi.",
+     "Anajifunganisha na nia na mawazo yetu,",
+     "kwahiyo tunatenda kama lengo ni la kwetu."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       16,
+       "Em",
+       "Gm"
+      ],
+      [
+       22,
+       "C",
+       "E♭"
+      ],
+      [
+       34,
+       "Em",
+       "Gm"
+      ]
+     ],
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       12,
+       "Em",
+       "Gm"
+      ],
+      [
+       19,
+       "C",
+       "E♭"
+      ],
+      [
+       33,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "A♭"
+      ],
+      [
+       19,
+       "Am",
+       "Cm"
+      ]
+     ],
+     [
+      [
+       0,
+       "Dm",
+       "Fm"
+      ],
+      [
+       18,
+       "Am",
+       "Cm"
+      ],
+      [
+       20,
+       "Am",
+       "Cm"
+      ],
+      [
+       32,
+       "G",
+       "B♭"
+      ],
+      [
+       38,
+       "Am",
+       "Cm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Nakuja upesi, na ujira wangu, …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "Cm"
+      ],
+      [
+       14,
+       "Dm",
+       "Fm"
+      ],
+      [
+       23,
+       "Em",
+       "Gm"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 150,
+  "title": "Dini Ya Kweli",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   6,
+   7
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Mpende Mungu wako kwa moyo wako, nafsi yako,",
+     "nguvu zako, na kwa akili. Mpende Bwana,",
+     "kwa nguvu zako na kwa akili.",
+     "Mpende Mungu wako kwa moyo wako, nafsi yako,",
+     "nguvu zako, na kwa akili. Mpende Bwana,",
+     "kwa nguvu zako na kwa akili.",
+     "Na jirani kama nafsi yako."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "A",
+       "C"
+      ],
+      [
+       9,
+       "C♯m",
+       "Em"
+      ],
+      [
+       15,
+       "D",
+       "F"
+      ],
+      [
+       18,
+       "E",
+       "G"
+      ],
+      [
+       27,
+       "A",
+       "C"
+      ],
+      [
+       33,
+       "F♯m",
+       "Am"
+      ],
+      [
+       41,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       0,
+       "Bm",
+       "Dm"
+      ],
+      [
+       8,
+       "E",
+       "G"
+      ],
+      [
+       22,
+       "F♯m",
+       "Am"
+      ],
+      [
+       26,
+       "Bm",
+       "Dm"
+      ],
+      [
+       36,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "C♯",
+       "E"
+      ],
+      [
+       12,
+       "F♯m",
+       "Am"
+      ],
+      [
+       15,
+       "D",
+       "F"
+      ],
+      [
+       25,
+       "E7",
+       "G7"
+      ]
+     ],
+     [
+      [
+       0,
+       "A",
+       "C"
+      ],
+      [
+       9,
+       "C♯m",
+       "Em"
+      ],
+      [
+       15,
+       "D",
+       "F"
+      ],
+      [
+       18,
+       "E",
+       "G"
+      ],
+      [
+       27,
+       "A",
+       "C"
+      ],
+      [
+       33,
+       "F♯m",
+       "Am"
+      ],
+      [
+       41,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       0,
+       "Bm",
+       "Dm"
+      ],
+      [
+       8,
+       "E",
+       "G"
+      ],
+      [
+       22,
+       "F♯m",
+       "Am"
+      ],
+      [
+       26,
+       "Bm",
+       "Dm"
+      ],
+      [
+       36,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "C♯",
+       "E"
+      ],
+      [
+       12,
+       "F♯m",
+       "Am"
+      ],
+      [
+       15,
+       "D",
+       "F"
+      ],
+      [
+       25,
+       "E7",
+       "G7"
+      ]
+     ],
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "num": 151,
+  "title": "Kama Kuna Lolote la Kweli",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   5,
+   5
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Kama kuna la kweli, kama kuna la unyofu,",
+     "kama kuna la haki, yote yaliyo safi,",
+     "yote yenye kupendeza, iwapo kuna lenye sifa njema;",
+     "iwapo kuna wema, uzuri wowote,",
+     "yatafakarini hayo, tafakarini hayo."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       10,
+       "G",
+       "B♭"
+      ],
+      [
+       16,
+       "A",
+       "C"
+      ],
+      [
+       20,
+       "A7",
+       "C7"
+      ],
+      [
+       30,
+       "G",
+       "B♭"
+      ],
+      [
+       34,
+       "D",
+       "F"
+      ],
+      [
+       37,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       10,
+       "G",
+       "B♭"
+      ],
+      [
+       15,
+       "A",
+       "C"
+      ],
+      [
+       19,
+       "D",
+       "F"
+      ],
+      [
+       28,
+       "Bm",
+       "Dm"
+      ],
+      [
+       33,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "G",
+       "B♭"
+      ],
+      [
+       5,
+       "D",
+       "F"
+      ],
+      [
+       11,
+       "Bm",
+       "Dm"
+      ],
+      [
+       15,
+       "A",
+       "C"
+      ],
+      [
+       22,
+       "D",
+       "F"
+      ],
+      [
+       30,
+       "G",
+       "B♭"
+      ],
+      [
+       39,
+       "A",
+       "C"
+      ],
+      [
+       47,
+       "A7",
+       "C7"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       3,
+       "G",
+       "B♭"
+      ],
+      [
+       11,
+       "A",
+       "C"
+      ],
+      [
+       13,
+       "A7",
+       "C7"
+      ],
+      [
+       17,
+       "D",
+       "F"
+      ],
+      [
+       20,
+       "G",
+       "B♭"
+      ],
+      [
+       27,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       8,
+       "Em",
+       "Gm"
+      ],
+      [
+       15,
+       "A",
+       "C"
+      ],
+      [
+       19,
+       "Bm",
+       "Dm"
+      ],
+      [
+       27,
+       "A",
+       "C"
+      ],
+      [
+       32,
+       "D",
+       "F"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 152,
+  "title": "Uaminifu Wako Ni Mkubwa",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   16,
+   16
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Uaminifu wako ni mkubwa!",
+     "Huna kivuli cha kugeuka;",
+     "huruma zako Baba hazikomi,",
+     "ulivyokuwa ndivyo ulivyo."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       2,
+       "Caug",
+       "Daug"
+      ],
+      [
+       4,
+       "F",
+       "G"
+      ],
+      [
+       11,
+       "G",
+       "A"
+      ],
+      [
+       18,
+       "F/C",
+       "G/D"
+      ],
+      [
+       20,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "G"
+      ],
+      [
+       7,
+       "C",
+       "D"
+      ],
+      [
+       16,
+       "D",
+       "E"
+      ],
+      [
+       21,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       0,
+       "G7",
+       "A7"
+      ],
+      [
+       7,
+       "C",
+       "D"
+      ],
+      [
+       21,
+       "F",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "F♯dim",
+       "Fdim"
+      ],
+      [
+       6,
+       "C/G",
+       "D/A"
+      ],
+      [
+       14,
+       "G",
+       "A"
+      ],
+      [
+       21,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Uaminifu wako ni mkubwa!",
+     "Kila siku naona rehema mpya.",
+     "Mahitaji yangu yote umenipa.",
+     "Uaminifu wako mkubwa kwangu!"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       2,
+       "Caug",
+       "Daug"
+      ],
+      [
+       4,
+       "F",
+       "G"
+      ],
+      [
+       11,
+       "G",
+       "A"
+      ],
+      [
+       18,
+       "F/C",
+       "G/D"
+      ],
+      [
+       20,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       0,
+       "G7",
+       "A7"
+      ],
+      [
+       7,
+       "C",
+       "D"
+      ],
+      [
+       13,
+       "Cm",
+       "Dm"
+      ],
+      [
+       16,
+       "G/D",
+       "A/E"
+      ],
+      [
+       23,
+       "D7",
+       "E7"
+      ],
+      [
+       24,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       0,
+       "G7",
+       "A7"
+      ],
+      [
+       6,
+       "C",
+       "D"
+      ],
+      [
+       23,
+       "F",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "F♯dim",
+       "Fdim"
+      ],
+      [
+       6,
+       "C/G",
+       "D/A"
+      ],
+      [
+       17,
+       "G7",
+       "A7"
+      ],
+      [
+       24,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Joto na baridi, nayo mavuno,",
+     "jua, mwezi, nyota juu angani,",
+     "vyaungana na maumbile yote",
+     "kutangaza uaminifu wako."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       5,
+       "Caug",
+       "Daug"
+      ],
+      [
+       8,
+       "F",
+       "G"
+      ],
+      [
+       16,
+       "G",
+       "A"
+      ],
+      [
+       23,
+       "F/C",
+       "G/D"
+      ],
+      [
+       25,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "G"
+      ],
+      [
+       8,
+       "C",
+       "D"
+      ],
+      [
+       18,
+       "D",
+       "E"
+      ],
+      [
+       26,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       0,
+       "G7",
+       "A7"
+      ],
+      [
+       7,
+       "C",
+       "D"
+      ],
+      [
+       22,
+       "F",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "F♯dim",
+       "Fdim"
+      ],
+      [
+       7,
+       "C/G",
+       "D/A"
+      ],
+      [
+       14,
+       "G",
+       "A"
+      ],
+      [
+       21,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Msamaha wa dhambi na amani,",
+     "uwepo wako uongozao,",
+     "nguvu ya leo, tumaini la kesho,",
+     "baraka tele ni zangu zote!"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       3,
+       "Caug",
+       "Daug"
+      ],
+      [
+       5,
+       "F",
+       "G"
+      ],
+      [
+       14,
+       "G",
+       "A"
+      ],
+      [
+       22,
+       "F/C",
+       "G/D"
+      ],
+      [
+       24,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "G"
+      ],
+      [
+       6,
+       "C",
+       "D"
+      ],
+      [
+       12,
+       "D",
+       "E"
+      ],
+      [
+       18,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       0,
+       "G7",
+       "A7"
+      ],
+      [
+       9,
+       "C",
+       "D"
+      ],
+      [
+       25,
+       "F",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "F♯dim",
+       "Fdim"
+      ],
+      [
+       7,
+       "C/G",
+       "D/A"
+      ],
+      [
+       15,
+       "G",
+       "A"
+      ],
+      [
+       23,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 153,
+  "title": "Je Tunawezaje Kuwa Katikati?",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 5,
+  "chord_stats": [
+   20,
+   20
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Je tunawezaje kuwa katikati",
+     "na Mungu anasema \"tetea kweli!\".",
+     "Hatuwezi puuza ombi la mbingu;",
+     "kwani tukikataa, tukiziba sikio,",
+     "twadhihirisha tumeikataa kweli."
+    ],
+    "chords": [
+     [
+      [
+       3,
+       "Am",
+       "Dm"
+      ],
+      [
+       5,
+       "C",
+       "F"
+      ],
+      [
+       7,
+       "G",
+       "C"
+      ],
+      [
+       9,
+       "Am",
+       "Dm"
+      ],
+      [
+       19,
+       "D",
+       "G"
+      ],
+      [
+       23,
+       "E",
+       "A"
+      ],
+      [
+       25,
+       "Am",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "B♭"
+      ],
+      [
+       3,
+       "C",
+       "F"
+      ],
+      [
+       9,
+       "G",
+       "C"
+      ],
+      [
+       12,
+       "Am",
+       "Dm"
+      ],
+      [
+       20,
+       "D",
+       "G"
+      ],
+      [
+       27,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "B♭"
+      ],
+      [
+       9,
+       "G",
+       "C"
+      ],
+      [
+       11,
+       "Am",
+       "Dm"
+      ],
+      [
+       16,
+       "D",
+       "G"
+      ],
+      [
+       26,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       6,
+       "F",
+       "B♭"
+      ],
+      [
+       10,
+       "G",
+       "C"
+      ],
+      [
+       12,
+       "Am",
+       "Dm"
+      ],
+      [
+       21,
+       "D",
+       "G"
+      ],
+      [
+       26,
+       "C",
+       "F"
+      ],
+      [
+       28,
+       "Bm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       3,
+       "E",
+       "A"
+      ],
+      [
+       8,
+       "Dm",
+       "Gm"
+      ],
+      [
+       10,
+       "Am",
+       "Dm"
+      ],
+      [
+       18,
+       "Dm",
+       "Gm"
+      ],
+      [
+       21,
+       "E",
+       "A"
+      ],
+      [
+       28,
+       "Am",
+       "Dm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Kristo alisema, \"asiyekusanya",
+     "pamoja na Mimi anatawanya.\"",
+     "Kuna pande mbili tu, wema na waovu.",
+     "Basi twaa neema aitoayo Mungu,",
+     "pambana na dhambi hata kwa damu."
+    ],
+    "chords": [
+     [
+      [
+       3,
+       "Am",
+       "Dm"
+      ],
+      [
+       7,
+       "C",
+       "F"
+      ],
+      [
+       8,
+       "G",
+       "C"
+      ],
+      [
+       10,
+       "Am",
+       "Dm"
+      ],
+      [
+       20,
+       "D",
+       "G"
+      ],
+      [
+       24,
+       "E",
+       "A"
+      ],
+      [
+       26,
+       "Am",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "B♭"
+      ],
+      [
+       2,
+       "C",
+       "F"
+      ],
+      [
+       7,
+       "G",
+       "C"
+      ],
+      [
+       10,
+       "Am",
+       "Dm"
+      ],
+      [
+       16,
+       "D",
+       "G"
+      ],
+      [
+       22,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       5,
+       "F",
+       "B♭"
+      ],
+      [
+       11,
+       "G",
+       "C"
+      ],
+      [
+       14,
+       "Am",
+       "Dm"
+      ],
+      [
+       23,
+       "D",
+       "G"
+      ],
+      [
+       32,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       5,
+       "F",
+       "B♭"
+      ],
+      [
+       10,
+       "G",
+       "C"
+      ],
+      [
+       12,
+       "Am",
+       "Dm"
+      ],
+      [
+       20,
+       "D",
+       "G"
+      ],
+      [
+       21,
+       "C",
+       "F"
+      ],
+      [
+       24,
+       "Bm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       2,
+       "E",
+       "A"
+      ],
+      [
+       8,
+       "Dm",
+       "Gm"
+      ],
+      [
+       11,
+       "Am",
+       "Dm"
+      ],
+      [
+       18,
+       "Dm",
+       "Gm"
+      ],
+      [
+       20,
+       "E",
+       "A"
+      ],
+      [
+       29,
+       "Am",
+       "Dm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Mungu aonyapo nani anakataa",
+     "kueneza habari hizi kubwa?",
+     "Kwani watu gizani hawana njia",
+     "ya kuwaokoa. Damu yao",
+     "i mikononi mwako na hakuna udhuru."
+    ],
+    "chords": [
+     [
+      [
+       2,
+       "Am",
+       "Dm"
+      ],
+      [
+       6,
+       "C",
+       "F"
+      ],
+      [
+       7,
+       "G",
+       "C"
+      ],
+      [
+       8,
+       "Am",
+       "Dm"
+      ],
+      [
+       19,
+       "D",
+       "G"
+      ],
+      [
+       22,
+       "E",
+       "A"
+      ],
+      [
+       24,
+       "Am",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "B♭"
+      ],
+      [
+       2,
+       "C",
+       "F"
+      ],
+      [
+       5,
+       "G",
+       "C"
+      ],
+      [
+       8,
+       "Am",
+       "Dm"
+      ],
+      [
+       15,
+       "D",
+       "G"
+      ],
+      [
+       22,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       6,
+       "F",
+       "B♭"
+      ],
+      [
+       11,
+       "G",
+       "C"
+      ],
+      [
+       13,
+       "Am",
+       "Dm"
+      ],
+      [
+       20,
+       "D",
+       "G"
+      ],
+      [
+       28,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       3,
+       "F",
+       "B♭"
+      ],
+      [
+       7,
+       "G",
+       "C"
+      ],
+      [
+       8,
+       "Am",
+       "Dm"
+      ],
+      [
+       15,
+       "D",
+       "G"
+      ],
+      [
+       20,
+       "C",
+       "F"
+      ]
+     ],
+     [
+      [
+       0,
+       "Bm",
+       "Em"
+      ],
+      [
+       6,
+       "E",
+       "A"
+      ],
+      [
+       11,
+       "Dm",
+       "Gm"
+      ],
+      [
+       14,
+       "Am",
+       "Dm"
+      ],
+      [
+       20,
+       "Dm",
+       "Gm"
+      ],
+      [
+       24,
+       "E",
+       "A"
+      ],
+      [
+       31,
+       "Am",
+       "Dm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "4",
+    "lines": [
+     "Basi njoni nyote msimamao tu,",
+     "msimike miguu yenu kwa Mungu!",
+     "Acheni maongezi ya kipuuzi!",
+     "Kuweni watakatifu bila waa,",
+     "na mpulize tarumbeta ya onyo."
+    ],
+    "chords": [
+     [
+      [
+       2,
+       "Am",
+       "Dm"
+      ],
+      [
+       5,
+       "C",
+       "F"
+      ],
+      [
+       8,
+       "G",
+       "C"
+      ],
+      [
+       11,
+       "Am",
+       "Dm"
+      ],
+      [
+       20,
+       "D",
+       "G"
+      ],
+      [
+       24,
+       "E",
+       "A"
+      ],
+      [
+       26,
+       "Am",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "B♭"
+      ],
+      [
+       3,
+       "C",
+       "F"
+      ],
+      [
+       8,
+       "G",
+       "C"
+      ],
+      [
+       10,
+       "Am",
+       "Dm"
+      ],
+      [
+       16,
+       "D",
+       "G"
+      ],
+      [
+       25,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "B♭"
+      ],
+      [
+       9,
+       "G",
+       "C"
+      ],
+      [
+       10,
+       "Am",
+       "Dm"
+      ],
+      [
+       19,
+       "D",
+       "G"
+      ],
+      [
+       24,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "B♭"
+      ],
+      [
+       9,
+       "G",
+       "C"
+      ],
+      [
+       11,
+       "Am",
+       "Dm"
+      ],
+      [
+       18,
+       "D",
+       "G"
+      ],
+      [
+       23,
+       "C",
+       "F"
+      ],
+      [
+       25,
+       "Bm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       4,
+       "E",
+       "A"
+      ],
+      [
+       8,
+       "Dm",
+       "Gm"
+      ],
+      [
+       11,
+       "Am",
+       "Dm"
+      ],
+      [
+       15,
+       "Dm",
+       "Gm"
+      ],
+      [
+       18,
+       "E",
+       "A"
+      ],
+      [
+       25,
+       "Am",
+       "Dm"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 154,
+  "title": "Madogo",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   4,
+   4
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Ni madogo, ni madogo yatakayonikuza,",
+     "ni madogo, ni madogo, Bwana ataka nijue.",
+     "Nikiwa mwaminifu kwayo ndipo makubwa yaja,",
+     "lakini nikiyapuuza siwezi kukua."
+    ],
+    "chords": [
+     [
+      [
+       5,
+       "C",
+       "D"
+      ],
+      [
+       29,
+       "G",
+       "A"
+      ],
+      [
+       33,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       5,
+       "Dm",
+       "Em"
+      ],
+      [
+       16,
+       "G",
+       "A"
+      ],
+      [
+       28,
+       "G7",
+       "A7"
+      ],
+      [
+       38,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "G"
+      ],
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "G7",
+       "A7"
+      ],
+      [
+       20,
+       "C",
+       "D"
+      ],
+      [
+       29,
+       "G",
+       "A"
+      ],
+      [
+       39,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       2,
+       "F",
+       "G"
+      ],
+      [
+       7,
+       "G",
+       "A"
+      ],
+      [
+       13,
+       "C",
+       "D"
+      ],
+      [
+       16,
+       "Am",
+       "Bm"
+      ],
+      [
+       21,
+       "Dm",
+       "Em"
+      ],
+      [
+       26,
+       "G",
+       "A"
+      ],
+      [
+       30,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 155,
+  "title": "Ashukuriwe Mungu",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   4,
+   4
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Ashukuriwe Mungu atupaye ushindi",
+     "kwa Bwana wetu, Bwana wetu Kristo.",
+     "Basi, ndugu zangu wapendwa, mwimarike,",
+     "msitikisike, daima mzidi kwenye kazi ya Bwana."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       6,
+       "A",
+       "C"
+      ],
+      [
+       13,
+       "Bm",
+       "Dm"
+      ],
+      [
+       18,
+       "G",
+       "B♭"
+      ],
+      [
+       25,
+       "D",
+       "F"
+      ],
+      [
+       29,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "G♯m",
+       "Bm"
+      ],
+      [
+       4,
+       "F♯dim",
+       "F♯dim"
+      ],
+      [
+       10,
+       "C♯m",
+       "Em"
+      ],
+      [
+       22,
+       "A",
+       "C"
+      ],
+      [
+       24,
+       "B7",
+       "D7"
+      ],
+      [
+       30,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       12,
+       "A",
+       "C"
+      ],
+      [
+       20,
+       "Bm",
+       "Dm"
+      ],
+      [
+       33,
+       "G",
+       "B♭"
+      ]
+     ],
+     [
+      [
+       3,
+       "E",
+       "G"
+      ],
+      [
+       9,
+       "B",
+       "D"
+      ],
+      [
+       13,
+       "G♯m",
+       "Bm"
+      ],
+      [
+       15,
+       "F♯dim",
+       "F♯dim"
+      ],
+      [
+       19,
+       "C♯m",
+       "Em"
+      ],
+      [
+       32,
+       "A",
+       "C"
+      ],
+      [
+       37,
+       "B7",
+       "D7"
+      ],
+      [
+       43,
+       "E",
+       "G"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 156,
+  "title": "Leta Mikate Yako ya Shahiri kwa Yesu",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   12,
+   12
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "\"Nendeni ulimwenguni\" kwa imani, kwa pendo,",
+     "bila shaka juu ya Mungu kuwapa mahitaji.",
+     "Leta mkate wako kwa Yesu, Aweza kuzidisha,",
+     "wenye njaa wanangojea, je! utaacha wafe?"
+    ],
+    "chords": [
+     [
+      [
+       6,
+       "C",
+       "D"
+      ],
+      [
+       15,
+       "Fm",
+       "Gm"
+      ],
+      [
+       27,
+       "C6",
+       "D6"
+      ],
+      [
+       39,
+       "Em",
+       "F♯m"
+      ]
+     ],
+     [
+      [
+       5,
+       "F",
+       "G"
+      ],
+      [
+       18,
+       "Gdim",
+       "F♯dim"
+      ],
+      [
+       24,
+       "Dm",
+       "Em"
+      ],
+      [
+       33,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       37,
+       "G7",
+       "A7"
+      ]
+     ],
+     [
+      [
+       0,
+       "Am",
+       "Bm"
+      ],
+      [
+       13,
+       "Em",
+       "F♯m"
+      ],
+      [
+       26,
+       "F",
+       "G"
+      ],
+      [
+       34,
+       "Fm",
+       "Gm"
+      ]
+     ],
+     [
+      [
+       6,
+       "C/G",
+       "D/A"
+      ],
+      [
+       18,
+       "A7",
+       "B7"
+      ],
+      [
+       28,
+       "Dm",
+       "Em"
+      ],
+      [
+       31,
+       "Fm/D",
+       "Gm/E"
+      ],
+      [
+       37,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Pokea toka kwa Yesu, jaza mikono yako:",
+     "mkate hai kwa maelfu, ili wale waishi!",
+     "Leta mkate wako kwa Yesu, Atakupa mahitaji",
+     "kutoka kwa Baba yake, atawalisha nyote."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       15,
+       "Fm",
+       "Gm"
+      ],
+      [
+       26,
+       "C6",
+       "D6"
+      ],
+      [
+       35,
+       "Em",
+       "F♯m"
+      ]
+     ],
+     [
+      [
+       6,
+       "F",
+       "G"
+      ],
+      [
+       16,
+       "Gdim",
+       "F♯dim"
+      ],
+      [
+       22,
+       "Dm",
+       "Em"
+      ],
+      [
+       31,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       34,
+       "G7",
+       "A7"
+      ]
+     ],
+     [
+      [
+       0,
+       "Am",
+       "Bm"
+      ],
+      [
+       13,
+       "Em",
+       "F♯m"
+      ],
+      [
+       26,
+       "F",
+       "G"
+      ],
+      [
+       36,
+       "Fm",
+       "Gm"
+      ]
+     ],
+     [
+      [
+       4,
+       "C/G",
+       "D/A"
+      ],
+      [
+       16,
+       "A7",
+       "B7"
+      ],
+      [
+       25,
+       "Dm",
+       "Em"
+      ],
+      [
+       29,
+       "Fm/D",
+       "Gm/E"
+      ],
+      [
+       36,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Nani atahudumia maskini kwa furaha?",
+     "Nani 'tamimina pendo kwa wenye maumivu?",
+     "Leta mkate wako kwa Yesu, amini 'tazidisha,",
+     "amri zake ni ahadi kwa ajili ya mavuno!"
+    ],
+    "chords": [
+     [
+      [
+       5,
+       "C",
+       "D"
+      ],
+      [
+       12,
+       "Fm",
+       "Gm"
+      ],
+      [
+       21,
+       "C6",
+       "D6"
+      ],
+      [
+       32,
+       "Em",
+       "F♯m"
+      ]
+     ],
+     [
+      [
+       6,
+       "F",
+       "G"
+      ],
+      [
+       15,
+       "Gdim",
+       "F♯dim"
+      ],
+      [
+       21,
+       "Dm",
+       "Em"
+      ],
+      [
+       33,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       36,
+       "G7",
+       "A7"
+      ]
+     ],
+     [
+      [
+       0,
+       "Am",
+       "Bm"
+      ],
+      [
+       13,
+       "Em",
+       "F♯m"
+      ],
+      [
+       26,
+       "F",
+       "G"
+      ],
+      [
+       35,
+       "Fm",
+       "Gm"
+      ]
+     ],
+     [
+      [
+       5,
+       "C/G",
+       "D/A"
+      ],
+      [
+       14,
+       "A7",
+       "B7"
+      ],
+      [
+       26,
+       "Dm",
+       "Em"
+      ],
+      [
+       32,
+       "Fm/D",
+       "Gm/E"
+      ],
+      [
+       36,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 157,
+  "title": "Mtwike Bwana Mzigo Wako",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 5,
+  "chord_stats": [
+   4,
+   4
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Mtwike Bwana mzigo wako, na Atakutegemeza.",
+     "Hatamwacha mwenye haki ayumbe na aanguke.",
+     "Mtwike Bwana mzigo, na Atakutegemeza,",
+     "Atakutegemeza."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Bm",
+       "Em"
+      ],
+      [
+       7,
+       "F♯7",
+       "B7"
+      ],
+      [
+       13,
+       "G",
+       "C"
+      ],
+      [
+       21,
+       "D",
+       "G"
+      ],
+      [
+       28,
+       "Em",
+       "Am"
+      ],
+      [
+       31,
+       "Bm",
+       "Em"
+      ],
+      [
+       37,
+       "A",
+       "D"
+      ],
+      [
+       39,
+       "D",
+       "G"
+      ]
+     ],
+     [
+      [
+       2,
+       "Bm",
+       "Em"
+      ],
+      [
+       14,
+       "F♯7",
+       "B7"
+      ],
+      [
+       23,
+       "G",
+       "C"
+      ],
+      [
+       24,
+       "D",
+       "G"
+      ],
+      [
+       30,
+       "Em",
+       "Am"
+      ],
+      [
+       34,
+       "Bm",
+       "Em"
+      ],
+      [
+       38,
+       "A",
+       "D"
+      ]
+     ],
+     [
+      [
+       0,
+       "Bm",
+       "Em"
+      ],
+      [
+       7,
+       "F♯7",
+       "B7"
+      ],
+      [
+       13,
+       "G",
+       "C"
+      ],
+      [
+       23,
+       "Em",
+       "Am"
+      ],
+      [
+       26,
+       "Bm",
+       "Em"
+      ],
+      [
+       32,
+       "A",
+       "D"
+      ],
+      [
+       34,
+       "D",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "Bm",
+       "Em"
+      ],
+      [
+       1,
+       "F♯7",
+       "B7"
+      ],
+      [
+       9,
+       "G",
+       "C"
+      ],
+      [
+       11,
+       "D",
+       "G"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 159,
+  "title": "Kristo Yesu Bwana Wangu",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   8,
+   8
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Yote kwangu ni hasara kwa ule uzuri",
+     "wa kumjua Kristo Bwana wangu.",
+     "Kwake nimepata hasara ya yote,",
+     "nayaona mavi, nipate Kristo.",
+     "Yote kwangu ni hasara kwa ule uzuri",
+     "wa kumjua Kristo Bwana wangu.",
+     "Kwake nimepata hasara ya yote,",
+     "nayaona mavi, nipate Kristo, nipate Kristo."
+    ],
+    "chords": [
+     [
+      [
+       5,
+       "C",
+       "D"
+      ],
+      [
+       12,
+       "G",
+       "A"
+      ],
+      [
+       19,
+       "Am",
+       "Bm"
+      ],
+      [
+       22,
+       "E",
+       "F♯"
+      ],
+      [
+       27,
+       "Am",
+       "Bm"
+      ],
+      [
+       33,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       6,
+       "G7",
+       "A7"
+      ],
+      [
+       17,
+       "C",
+       "D"
+      ],
+      [
+       25,
+       "Gsus4",
+       "Asus4"
+      ]
+     ],
+     [
+      [
+       0,
+       "G7",
+       "A7"
+      ],
+      [
+       3,
+       "C",
+       "D"
+      ],
+      [
+       12,
+       "Dm",
+       "Em"
+      ],
+      [
+       19,
+       "E",
+       "F♯"
+      ],
+      [
+       27,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "G"
+      ],
+      [
+       10,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "Fmaj7",
+       "Gmaj7"
+      ],
+      [
+       16,
+       "C",
+       "D"
+      ],
+      [
+       24,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       5,
+       "C",
+       "D"
+      ],
+      [
+       12,
+       "G",
+       "A"
+      ],
+      [
+       19,
+       "Am",
+       "Bm"
+      ],
+      [
+       22,
+       "E",
+       "F♯"
+      ],
+      [
+       27,
+       "Am",
+       "Bm"
+      ],
+      [
+       33,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       6,
+       "G7",
+       "A7"
+      ],
+      [
+       17,
+       "C",
+       "D"
+      ],
+      [
+       25,
+       "Gsus4",
+       "Asus4"
+      ]
+     ],
+     [
+      [
+       0,
+       "G7",
+       "A7"
+      ],
+      [
+       3,
+       "C",
+       "D"
+      ],
+      [
+       12,
+       "Dm",
+       "Em"
+      ],
+      [
+       19,
+       "E",
+       "F♯"
+      ],
+      [
+       27,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "G"
+      ],
+      [
+       10,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "Fmaj7",
+       "Gmaj7"
+      ],
+      [
+       16,
+       "C",
+       "D"
+      ],
+      [
+       24,
+       "G",
+       "A"
+      ],
+      [
+       36,
+       "Am",
+       "Bm"
+      ],
+      [
+       37,
+       "Am",
+       "Bm"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 160,
+  "title": "Mtu Yeyote Akitaka Kunifuata",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   4,
+   4
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Mtu yeyote akitaka kunifuata ajikane,",
+     "abebe msalaba wake, na anifuate.",
+     "Atakaye kuokoa nafsi yake ataipoteza,",
+     "na atakaye ipoteza huyo ataiona. 'Taiona."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "A",
+       "C"
+      ],
+      [
+       11,
+       "E",
+       "G"
+      ],
+      [
+       23,
+       "F♯m",
+       "Am"
+      ],
+      [
+       26,
+       "B",
+       "D"
+      ],
+      [
+       30,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "E7",
+       "G7"
+      ],
+      [
+       1,
+       "A",
+       "C"
+      ],
+      [
+       16,
+       "E",
+       "G"
+      ],
+      [
+       23,
+       "F♯m",
+       "Am"
+      ],
+      [
+       26,
+       "B",
+       "D"
+      ],
+      [
+       29,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "E7",
+       "G7"
+      ],
+      [
+       3,
+       "A",
+       "C"
+      ],
+      [
+       10,
+       "E",
+       "G"
+      ],
+      [
+       21,
+       "F♯m",
+       "Am"
+      ],
+      [
+       26,
+       "B",
+       "D"
+      ],
+      [
+       30,
+       "E",
+       "G"
+      ],
+      [
+       34,
+       "E7",
+       "G7"
+      ]
+     ],
+     [
+      [
+       0,
+       "A",
+       "C"
+      ],
+      [
+       6,
+       "E",
+       "G"
+      ],
+      [
+       16,
+       "F♯m",
+       "Am"
+      ],
+      [
+       19,
+       "B",
+       "D"
+      ],
+      [
+       24,
+       "E",
+       "G"
+      ],
+      [
+       28,
+       "E7",
+       "G7"
+      ],
+      [
+       34,
+       "E",
+       "G"
+      ],
+      [
+       37,
+       "E7",
+       "G7"
+      ],
+      [
+       38,
+       "A",
+       "C"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 161,
+  "title": "Jani",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   5,
+   6
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Mabonde na msitu vimevikwa majani yanayopendeza,",
+     "ambapo kuna jani jipya linaanza kuchomoza;",
+     "Taratibu linapenya ardhi, kwa nguvu isiyo ya kwake,",
+     "lafunguka kufuata jua, na nuru linayopewa.",
+     "Nguvu inayofanya kazi ndani ya jani la mwituni,",
+     "itafanya kwa nguvu zaidi, kwa mwenye kumwamini Mungu."
+    ],
+    "chords": [
+     [
+      [
+       2,
+       "C",
+       "D"
+      ],
+      [
+       8,
+       "Am",
+       "Bm"
+      ],
+      [
+       11,
+       "G",
+       "A"
+      ],
+      [
+       19,
+       "C",
+       "D"
+      ],
+      [
+       27,
+       "F",
+       "G"
+      ],
+      [
+       29,
+       "G",
+       "A"
+      ],
+      [
+       34,
+       "Am",
+       "Bm"
+      ],
+      [
+       38,
+       "C",
+       "D"
+      ],
+      [
+       45,
+       "G",
+       "A"
+      ]
+     ],
+     [],
+     [
+      [
+       2,
+       "C",
+       "D"
+      ],
+      [
+       6,
+       "Am",
+       "Bm"
+      ],
+      [
+       9,
+       "G",
+       "A"
+      ],
+      [
+       15,
+       "C",
+       "D"
+      ],
+      [
+       26,
+       "F",
+       "G"
+      ],
+      [
+       30,
+       "G",
+       "A"
+      ],
+      [
+       36,
+       "Am",
+       "Bm"
+      ],
+      [
+       39,
+       "C",
+       "D"
+      ],
+      [
+       48,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       2,
+       "C",
+       "D"
+      ],
+      [
+       4,
+       "Am",
+       "Bm"
+      ],
+      [
+       7,
+       "G",
+       "A"
+      ],
+      [
+       12,
+       "C",
+       "D"
+      ],
+      [
+       20,
+       "G",
+       "A"
+      ],
+      [
+       23,
+       "Am",
+       "Bm"
+      ],
+      [
+       35,
+       "F",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "G"
+      ],
+      [
+       9,
+       "F",
+       "G"
+      ],
+      [
+       13,
+       "G",
+       "A"
+      ],
+      [
+       17,
+       "C",
+       "D"
+      ],
+      [
+       19,
+       "F",
+       "G"
+      ],
+      [
+       28,
+       "G",
+       "A"
+      ],
+      [
+       33,
+       "Am",
+       "Bm"
+      ],
+      [
+       36,
+       "F",
+       "G"
+      ],
+      [
+       39,
+       "C",
+       "D"
+      ],
+      [
+       44,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       3,
+       "C",
+       "D"
+      ],
+      [
+       9,
+       "F",
+       "G"
+      ],
+      [
+       13,
+       "G",
+       "A"
+      ],
+      [
+       16,
+       "Am",
+       "Bm"
+      ],
+      [
+       22,
+       "F",
+       "G"
+      ],
+      [
+       33,
+       "C",
+       "D"
+      ],
+      [
+       42,
+       "F",
+       "G"
+      ],
+      [
+       47,
+       "G",
+       "A"
+      ],
+      [
+       49,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 162,
+  "title": "Upendo Hushika",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   6,
+   6
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Hakushikiliwa kwa misumari pale, ni upendo,",
+     "Wala si hofu iliyotukamata, ni upendo.",
+     "Si thawabu iliyotushikilia, ni upendo.",
+     "Na ni neema yako inatutunza ni kwa imani.",
+     "Hakushikiliwa na misumari pale",
+     "ni upendo kwangu mimi nawe."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "Gmaj7",
+       "Amaj7"
+      ],
+      [
+       24,
+       "D6",
+       "E6"
+      ],
+      [
+       37,
+       "F♯m",
+       "G♯m"
+      ],
+      [
+       39,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       5,
+       "Gmaj7",
+       "Amaj7"
+      ],
+      [
+       20,
+       "D6",
+       "E6"
+      ],
+      [
+       32,
+       "F♯m",
+       "G♯m"
+      ]
+     ],
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       8,
+       "Gmaj7",
+       "Amaj7"
+      ],
+      [
+       21,
+       "D6",
+       "E6"
+      ],
+      [
+       32,
+       "F♯m",
+       "G♯m"
+      ]
+     ],
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       8,
+       "Gmaj7",
+       "Amaj7"
+      ],
+      [
+       22,
+       "D6",
+       "E6"
+      ],
+      [
+       31,
+       "F♯m",
+       "G♯m"
+      ],
+      [
+       36,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       7,
+       "Gmaj7",
+       "Amaj7"
+      ],
+      [
+       23,
+       "D6",
+       "E6"
+      ]
+     ],
+     [
+      [
+       4,
+       "F♯m",
+       "G♯m"
+      ],
+      [
+       17,
+       "G",
+       "A"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 163,
+  "title": "Injili Aliyofundisha Yesu",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   16,
+   16
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Injili aliyofundisha Yesu na kuishi;",
+     "iliponya vyote roho, akili na mwili.",
+     "Magonjwa na dhambi alivitakasa vyote;",
+     "mkondo wa uhai kwa wanadamu wote."
+    ],
+    "chords": [
+     [
+      [
+       1,
+       "A",
+       "C"
+      ],
+      [
+       10,
+       "D",
+       "F"
+      ],
+      [
+       21,
+       "A",
+       "C"
+      ],
+      [
+       32,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       1,
+       "A",
+       "C"
+      ],
+      [
+       12,
+       "D",
+       "F"
+      ],
+      [
+       22,
+       "E",
+       "G"
+      ],
+      [
+       33,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       2,
+       "E",
+       "G"
+      ],
+      [
+       9,
+       "F♯m",
+       "Am"
+      ],
+      [
+       15,
+       "D",
+       "F"
+      ],
+      [
+       20,
+       "A",
+       "C"
+      ],
+      [
+       24,
+       "E",
+       "G"
+      ],
+      [
+       28,
+       "F♯m",
+       "Am"
+      ],
+      [
+       31,
+       "D",
+       "F"
+      ],
+      [
+       34,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       1,
+       "E",
+       "G"
+      ],
+      [
+       7,
+       "F♯m",
+       "Am"
+      ],
+      [
+       11,
+       "D",
+       "F"
+      ],
+      [
+       15,
+       "A",
+       "C"
+      ],
+      [
+       21,
+       "E",
+       "G"
+      ],
+      [
+       30,
+       "A",
+       "C"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Injili hii haijabadilika hata chembe;",
+     "imejengwa kwenye Neno lake la milele.",
+     "Ahadi ni funguo za amani na afya;",
+     "na Yesu ndiye tiba ambayo zimebeba."
+    ],
+    "chords": [
+     [
+      [
+       1,
+       "A",
+       "C"
+      ],
+      [
+       13,
+       "D",
+       "F"
+      ],
+      [
+       20,
+       "A",
+       "C"
+      ],
+      [
+       33,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       1,
+       "A",
+       "C"
+      ],
+      [
+       13,
+       "D",
+       "F"
+      ],
+      [
+       24,
+       "E",
+       "G"
+      ],
+      [
+       34,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       1,
+       "E",
+       "G"
+      ],
+      [
+       6,
+       "F♯m",
+       "Am"
+      ],
+      [
+       11,
+       "D",
+       "F"
+      ],
+      [
+       16,
+       "A",
+       "C"
+      ],
+      [
+       20,
+       "E",
+       "G"
+      ],
+      [
+       25,
+       "F♯m",
+       "Am"
+      ],
+      [
+       28,
+       "D",
+       "F"
+      ],
+      [
+       29,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       3,
+       "E",
+       "G"
+      ],
+      [
+       8,
+       "F♯m",
+       "Am"
+      ],
+      [
+       14,
+       "D",
+       "F"
+      ],
+      [
+       19,
+       "A",
+       "C"
+      ],
+      [
+       23,
+       "E",
+       "G"
+      ],
+      [
+       32,
+       "A",
+       "C"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Uhai wa Yesu nafsini ni afya ya kweli;",
+     "huondoa tabia za kitumwa maishani.",
+     "Ni chemchemi iponyayo neva na ubongo;",
+     "kionjo cha dunia isiyo na mateso."
+    ],
+    "chords": [
+     [
+      [
+       1,
+       "A",
+       "C"
+      ],
+      [
+       10,
+       "D",
+       "F"
+      ],
+      [
+       21,
+       "A",
+       "C"
+      ],
+      [
+       35,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       2,
+       "A",
+       "C"
+      ],
+      [
+       10,
+       "D",
+       "F"
+      ],
+      [
+       19,
+       "E",
+       "G"
+      ],
+      [
+       31,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       3,
+       "E",
+       "G"
+      ],
+      [
+       7,
+       "F♯m",
+       "Am"
+      ],
+      [
+       13,
+       "D",
+       "F"
+      ],
+      [
+       16,
+       "A",
+       "C"
+      ],
+      [
+       22,
+       "E",
+       "G"
+      ],
+      [
+       27,
+       "F♯m",
+       "Am"
+      ],
+      [
+       31,
+       "D",
+       "F"
+      ],
+      [
+       33,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       2,
+       "E",
+       "G"
+      ],
+      [
+       7,
+       "F♯m",
+       "Am"
+      ],
+      [
+       13,
+       "D",
+       "F"
+      ],
+      [
+       17,
+       "A",
+       "C"
+      ],
+      [
+       20,
+       "E",
+       "G"
+      ],
+      [
+       30,
+       "A",
+       "C"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "4",
+    "lines": [
+     "Kwahiyo mtafute leo na hayupo mbali;",
+     "usitumaini watu, umwite Mwokozi.",
+     "Ndipo uhai wake utafurika ndani,",
+     "na ndipo utamwona Mungu kama Daktari!"
+    ],
+    "chords": [
+     [
+      [
+       3,
+       "A",
+       "C"
+      ],
+      [
+       11,
+       "D",
+       "F"
+      ],
+      [
+       20,
+       "A",
+       "C"
+      ],
+      [
+       33,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       1,
+       "A",
+       "C"
+      ],
+      [
+       8,
+       "D",
+       "F"
+      ],
+      [
+       18,
+       "E",
+       "G"
+      ],
+      [
+       29,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       3,
+       "E",
+       "G"
+      ],
+      [
+       7,
+       "F♯m",
+       "Am"
+      ],
+      [
+       11,
+       "D",
+       "F"
+      ],
+      [
+       16,
+       "A",
+       "C"
+      ],
+      [
+       19,
+       "E",
+       "G"
+      ],
+      [
+       23,
+       "F♯m",
+       "Am"
+      ],
+      [
+       26,
+       "D",
+       "F"
+      ],
+      [
+       29,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       3,
+       "E",
+       "G"
+      ],
+      [
+       9,
+       "F♯m",
+       "Am"
+      ],
+      [
+       12,
+       "D",
+       "F"
+      ],
+      [
+       18,
+       "A",
+       "C"
+      ],
+      [
+       24,
+       "E",
+       "G"
+      ],
+      [
+       34,
+       "A",
+       "C"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 164,
+  "title": "Maisha Yake",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   20,
+   20
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Aliacha makao Yake ya raha,",
+     "kwa ajili ya watu wenye dhambi;",
+     "Aliacha mbingu kuja kwenye vumbi,",
+     "ili kupanda mbegu takatifu."
+    ],
+    "chords": [
+     [
+      [
+       3,
+       "E",
+       "G"
+      ],
+      [
+       8,
+       "Gdim",
+       "Gdim"
+      ],
+      [
+       12,
+       "E",
+       "G"
+      ],
+      [
+       22,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       7,
+       "F♯m",
+       "Am"
+      ],
+      [
+       20,
+       "B7",
+       "D7"
+      ],
+      [
+       27,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       3,
+       "C♯m",
+       "Em"
+      ],
+      [
+       8,
+       "F♯dim",
+       "F♯dim"
+      ],
+      [
+       15,
+       "C♯m",
+       "Em"
+      ],
+      [
+       27,
+       "F♯m",
+       "Am"
+      ]
+     ],
+     [
+      [
+       8,
+       "A6",
+       "C6"
+      ],
+      [
+       20,
+       "F♯7",
+       "A7"
+      ],
+      [
+       24,
+       "B7",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Angeweza kubaki hukohuko juu,",
+     "Hakuwa na haja kuja chini.",
+     "Kujinyenyekeza bila kipimo,",
+     "kuzaliwa kama mwanadamu!"
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "E",
+       "G"
+      ],
+      [
+       9,
+       "Gdim",
+       "Gdim"
+      ],
+      [
+       13,
+       "E",
+       "G"
+      ],
+      [
+       22,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       4,
+       "F♯m",
+       "Am"
+      ],
+      [
+       17,
+       "B7",
+       "D7"
+      ],
+      [
+       23,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       2,
+       "C♯m",
+       "Em"
+      ],
+      [
+       7,
+       "F♯dim",
+       "F♯dim"
+      ],
+      [
+       12,
+       "C♯m",
+       "Em"
+      ],
+      [
+       22,
+       "F♯m",
+       "Am"
+      ]
+     ],
+     [
+      [
+       6,
+       "A6",
+       "C6"
+      ],
+      [
+       17,
+       "B7",
+       "D7"
+      ],
+      [
+       21,
+       "E",
+       "G"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Angeweza kuepuka njia hiyo",
+     "na kuishi maisha ya kawaida.",
+     "Angeweza kuwafanya dunia yote",
+     "wamtukuze Yeye kwa heshima."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "E",
+       "G"
+      ],
+      [
+       9,
+       "Gdim",
+       "Gdim"
+      ],
+      [
+       14,
+       "E",
+       "G"
+      ],
+      [
+       24,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       10,
+       "F♯m",
+       "Am"
+      ],
+      [
+       22,
+       "B7",
+       "D7"
+      ],
+      [
+       25,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       4,
+       "C♯m",
+       "Em"
+      ],
+      [
+       9,
+       "F♯dim",
+       "F♯dim"
+      ],
+      [
+       15,
+       "C♯m",
+       "Em"
+      ],
+      [
+       25,
+       "F♯m",
+       "Am"
+      ]
+     ],
+     [
+      [
+       7,
+       "A6",
+       "C6"
+      ],
+      [
+       19,
+       "B7",
+       "D7"
+      ],
+      [
+       24,
+       "E",
+       "G"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "4",
+    "lines": [
+     "Enyi mbingu na nchi shangaeni!",
+     "Muumbaji wenu msalabani!",
+     "Akikinywea kikombe kichungu,",
+     "Akipondwa kwa upotevu wetu."
+    ],
+    "chords": [
+     [
+      [
+       1,
+       "E",
+       "G"
+      ],
+      [
+       8,
+       "Gdim",
+       "Gdim"
+      ],
+      [
+       15,
+       "E",
+       "G"
+      ],
+      [
+       26,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       6,
+       "F♯m",
+       "Am"
+      ],
+      [
+       17,
+       "B7",
+       "D7"
+      ],
+      [
+       21,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       1,
+       "C♯m",
+       "Em"
+      ],
+      [
+       5,
+       "F♯dim",
+       "F♯dim"
+      ],
+      [
+       11,
+       "C♯m",
+       "Em"
+      ],
+      [
+       21,
+       "F♯m",
+       "Am"
+      ]
+     ],
+     [
+      [
+       5,
+       "A6",
+       "C6"
+      ],
+      [
+       19,
+       "F♯7",
+       "A7"
+      ],
+      [
+       24,
+       "B7",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "5",
+    "lines": [
+     "Je, naukataa upendo Wake,",
+     "naona maagizo ni magumu?",
+     "Alilitoa yote Aliyoweza.",
+     "Nitakufuata Wewe Bwana!"
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "E",
+       "G"
+      ],
+      [
+       7,
+       "Gdim",
+       "Gdim"
+      ],
+      [
+       11,
+       "E",
+       "G"
+      ],
+      [
+       20,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       6,
+       "F♯m",
+       "Am"
+      ],
+      [
+       17,
+       "B7",
+       "D7"
+      ],
+      [
+       21,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       1,
+       "C♯m",
+       "Em"
+      ],
+      [
+       7,
+       "F♯dim",
+       "F♯dim"
+      ],
+      [
+       11,
+       "C♯m",
+       "Em"
+      ],
+      [
+       19,
+       "F♯m",
+       "Am"
+      ]
+     ],
+     [
+      [
+       6,
+       "A6",
+       "C6"
+      ],
+      [
+       14,
+       "B7",
+       "D7"
+      ],
+      [
+       20,
+       "E",
+       "G"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 165,
+  "title": "Njia Zako Zi Juu Sana",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   20,
+   20
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Njia zako zi juu sana,",
+     "kuliko za wanadamu.",
+     "Muumba wa jua na nyota,",
+     "Mwasisi wa Wokovu wetu."
+    ],
+    "chords": [
+     [
+      [
+       5,
+       "D",
+       "F"
+      ],
+      [
+       15,
+       "G/D",
+       "B♭/F"
+      ],
+      [
+       19,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       16,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       3,
+       "Em",
+       "Gm"
+      ],
+      [
+       20,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       5,
+       "D",
+       "F"
+      ],
+      [
+       11,
+       "Em",
+       "Gm"
+      ],
+      [
+       15,
+       "D/A",
+       "F/C"
+      ],
+      [
+       18,
+       "A",
+       "C"
+      ],
+      [
+       20,
+       "D",
+       "F"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Tulidhani wewe U kama",
+     "miungu ya wapagani;",
+     "Unayepiga kwa hasira,",
+     "au kuangamiza viumbe wako."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "D",
+       "F"
+      ],
+      [
+       15,
+       "G/D",
+       "B♭/F"
+      ],
+      [
+       19,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       16,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       3,
+       "Em",
+       "Gm"
+      ],
+      [
+       18,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       6,
+       "D",
+       "F"
+      ],
+      [
+       11,
+       "Em",
+       "Gm"
+      ],
+      [
+       17,
+       "D/A",
+       "F/C"
+      ],
+      [
+       21,
+       "A",
+       "C"
+      ],
+      [
+       23,
+       "D",
+       "F"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Lakini sasa tunamjua,",
+     "Mungu asiyebadilika,",
+     "sheria unazotupa,",
+     "mawazo yako zaonesha."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "D",
+       "F"
+      ],
+      [
+       14,
+       "G/D",
+       "B♭/F"
+      ],
+      [
+       19,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       17,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       3,
+       "Em",
+       "Gm"
+      ],
+      [
+       14,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       4,
+       "D",
+       "F"
+      ],
+      [
+       9,
+       "Em",
+       "Gm"
+      ],
+      [
+       14,
+       "D/A",
+       "F/C"
+      ],
+      [
+       15,
+       "A",
+       "C"
+      ],
+      [
+       17,
+       "D",
+       "F"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "4",
+    "lines": [
+     "Hatuui maana huui,",
+     "Mungu usiye angamiza,",
+     "sheria yako i moyoni,",
+     "nasi hatutaangamiza."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "D",
+       "F"
+      ],
+      [
+       13,
+       "G/D",
+       "B♭/F"
+      ],
+      [
+       16,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       18,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       5,
+       "Em",
+       "Gm"
+      ],
+      [
+       18,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       5,
+       "D",
+       "F"
+      ],
+      [
+       9,
+       "Em",
+       "Gm"
+      ],
+      [
+       12,
+       "D/A",
+       "F/C"
+      ],
+      [
+       15,
+       "A",
+       "C"
+      ],
+      [
+       17,
+       "D",
+       "F"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "5",
+    "lines": [
+     "Dhambi ndio inaua;",
+     "mshahara wake mauti;",
+     "kwa Kristo tuna uzima,",
+     "maana njia Zake ni haki."
+    ],
+    "chords": [
+     [
+      [
+       3,
+       "D",
+       "F"
+      ],
+      [
+       13,
+       "G/D",
+       "B♭/F"
+      ],
+      [
+       16,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       17,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       4,
+       "Em",
+       "Gm"
+      ],
+      [
+       19,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       6,
+       "D",
+       "F"
+      ],
+      [
+       11,
+       "Em",
+       "Gm"
+      ],
+      [
+       16,
+       "D/A",
+       "F/C"
+      ],
+      [
+       19,
+       "A",
+       "C"
+      ],
+      [
+       21,
+       "D",
+       "F"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 166,
+  "title": "U Akilini Mwangu",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   12,
+   12
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Ee Mungu ndiwe nikuwazaye. Oh, naam.",
+     "Uweza Wako huninyenyekeza. Oh, naam.",
+     "Naamka asubuhi nikikuimba, na usiku nakuimba.",
+     "Ee Mungu ndiwe nikuwazaye. Oh, naam.",
+     "Kila siku nafikiri Neno lako. Oh, naam.",
+     "Nakubali ili unitumie,",
+     "Pendo linanizunguka. Nabaki kushangaa.",
+     "Ee Mungu ndiwe nakuwaza, ndiwe ninakuimba,",
+     "ninakuzungumzia.",
+     "Ee Mungu ndiwe nakuwaza, ndiwe ninakuimba,",
+     "ninakuzungumzia. U akilini. Naam ni Wewe.",
+     "Ni Wewe. Oh ni Wewe. Oh ni Wewe. Oh ni Wewe."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Dm",
+       "Em"
+      ],
+      [
+       9,
+       "A7",
+       "B7"
+      ],
+      [
+       23,
+       "Dm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       0,
+       "A7",
+       "B7"
+      ],
+      [
+       8,
+       "A7",
+       "B7"
+      ],
+      [
+       31,
+       "A7",
+       "B7"
+      ]
+     ],
+     [
+      [
+       3,
+       "Dm",
+       "Em"
+      ],
+      [
+       17,
+       "A7",
+       "B7"
+      ],
+      [
+       30,
+       "Dm",
+       "Em"
+      ],
+      [
+       41,
+       "A7",
+       "B7"
+      ]
+     ],
+     [
+      [
+       0,
+       "Dm",
+       "Em"
+      ],
+      [
+       9,
+       "A7",
+       "B7"
+      ],
+      [
+       23,
+       "Dm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       0,
+       "A7",
+       "B7"
+      ],
+      [
+       10,
+       "A7",
+       "B7"
+      ],
+      [
+       34,
+       "A7",
+       "B7"
+      ]
+     ],
+     [
+      [
+       4,
+       "Dm",
+       "Em"
+      ],
+      [
+       16,
+       "A7",
+       "B7"
+      ]
+     ],
+     [
+      [
+       2,
+       "Dm",
+       "Em"
+      ],
+      [
+       17,
+       "A7",
+       "B7"
+      ],
+      [
+       23,
+       "Dm",
+       "Em"
+      ],
+      [
+       33,
+       "A7",
+       "B7"
+      ]
+     ],
+     [
+      [
+       0,
+       "Dm",
+       "Em"
+      ],
+      [
+       9,
+       "A7",
+       "B7"
+      ],
+      [
+       28,
+       "Dm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       2,
+       "A7",
+       "B7"
+      ]
+     ],
+     [
+      [
+       0,
+       "Dm",
+       "Em"
+      ],
+      [
+       9,
+       "A7",
+       "B7"
+      ],
+      [
+       28,
+       "Dm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       2,
+       "A7",
+       "B7"
+      ],
+      [
+       28,
+       "Dm",
+       "Em"
+      ],
+      [
+       38,
+       "A7",
+       "B7"
+      ]
+     ],
+     [
+      [
+       9,
+       "Dm",
+       "Em"
+      ],
+      [
+       12,
+       "A7",
+       "B7"
+      ],
+      [
+       21,
+       "Dm",
+       "Em"
+      ],
+      [
+       24,
+       "A7",
+       "B7"
+      ],
+      [
+       33,
+       "Dm",
+       "Em"
+      ],
+      [
+       36,
+       "A7",
+       "B7"
+      ],
+      [
+       41,
+       "Dm",
+       "Em"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 167,
+  "title": "Wewe Upo",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   19,
+   21
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Naona watu wengi, na mizigo yao.",
+     "Wana picha hafifu kuhusu maisha yao.",
+     "Na twajua kwamba sote hubeba dhiki na mahangaiko.",
+     "Hebu kwanza nitatue hili, lakini bado!",
+     "Siwezi!"
+    ],
+    "chords": [
+     [
+      [
+       2,
+       "G",
+       "B♭"
+      ],
+      [
+       6,
+       "D",
+       "F/A"
+      ],
+      [
+       13,
+       "Em",
+       "Gm"
+      ],
+      [
+       23,
+       "Am",
+       "Cm"
+      ],
+      [
+       25,
+       "C",
+       "E♭"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       2,
+       "G",
+       "B♭"
+      ],
+      [
+       7,
+       "D",
+       "F/A"
+      ],
+      [
+       13,
+       "Em",
+       "Gm"
+      ],
+      [
+       20,
+       "Am",
+       "Cm"
+      ],
+      [
+       27,
+       "C",
+       "E♭"
+      ],
+      [
+       34,
+       "Dsus4",
+       "F(sus4)"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       3,
+       "Am",
+       "Cm"
+      ],
+      [
+       17,
+       "C",
+       "E♭"
+      ],
+      [
+       32,
+       "G",
+       "B♭"
+      ],
+      [
+       40,
+       "D",
+       "F/A"
+      ],
+      [
+       46,
+       "Em",
+       "Gm"
+      ]
+     ],
+     [
+      [
+       2,
+       "C",
+       "E♭"
+      ],
+      [
+       18,
+       "Am",
+       "Cm"
+      ],
+      [
+       26,
+       "C",
+       "E♭"
+      ],
+      [
+       28,
+       "D",
+       "F"
+      ],
+      [
+       35,
+       "G",
+       "B♭"
+      ]
+     ],
+     [
+      [
+       0,
+       "C",
+       "E♭"
+      ],
+      [
+       2,
+       "G",
+       "B♭"
+      ],
+      [
+       4,
+       "D",
+       "F"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Ni sawa kutoweza, Wewe upo.",
+     "Nakumbuka unaweza, Wewe upo.",
+     "Ninashangaa jinsi sheria zako zinavyotenda",
+     "kutimiza kusudi Lako.",
+     "Wewe upo, Wewe upo."
+    ],
+    "chords": [
+     [],
+     [
+      [
+       0,
+       "Em",
+       "Gm"
+      ],
+      [
+       13,
+       "Bm",
+       "Dm"
+      ],
+      [
+       19,
+       "C",
+       "E♭"
+      ],
+      [
+       25,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       7,
+       "G",
+       "B♭"
+      ],
+      [
+       14,
+       "Em",
+       "Gm"
+      ],
+      [
+       23,
+       "C",
+       "E♭"
+      ],
+      [
+       27,
+       "D",
+       "F"
+      ],
+      [
+       39,
+       "Em",
+       "Gm"
+      ]
+     ],
+     [
+      [
+       2,
+       "Bm",
+       "Dm"
+      ],
+      [
+       9,
+       "C",
+       "E♭"
+      ],
+      [
+       18,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       0,
+       "Em",
+       "Gm"
+      ],
+      [
+       6,
+       "Em",
+       "Gm"
+      ],
+      [
+       10,
+       "C",
+       "E♭"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Naona watu wengi, wanaguswa ndani,",
+     "Naona kazi Yako, Wafungua mikono Yako.",
+     "Sote tuna fursa ya kuujua uweza uponyao.",
+     "Ninajua kwamba wewe ni suluhisho!",
+     "Mungu mkuu!"
+    ],
+    "chords": [
+     [
+      [
+       2,
+       "G",
+       "B♭"
+      ],
+      [
+       6,
+       "D",
+       "F/A"
+      ],
+      [
+       13,
+       "Em",
+       "Gm"
+      ],
+      [
+       22,
+       "Am",
+       "Cm"
+      ],
+      [
+       24,
+       "C",
+       "E♭"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       2,
+       "G",
+       "B♭"
+      ],
+      [
+       6,
+       "D",
+       "F/A"
+      ],
+      [
+       11,
+       "Em",
+       "Gm"
+      ],
+      [
+       21,
+       "Am",
+       "Cm"
+      ],
+      [
+       28,
+       "C",
+       "E♭"
+      ],
+      [
+       35,
+       "Dsus4",
+       "F(sus4)"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       2,
+       "Am",
+       "Cm"
+      ],
+      [
+       16,
+       "C",
+       "E♭"
+      ],
+      [
+       27,
+       "G",
+       "B♭"
+      ],
+      [
+       32,
+       "D",
+       "F/A"
+      ],
+      [
+       38,
+       "Em",
+       "Gm"
+      ]
+     ],
+     [
+      [
+       2,
+       "C",
+       "E♭"
+      ],
+      [
+       15,
+       "Am",
+       "Cm"
+      ],
+      [
+       23,
+       "C",
+       "E♭"
+      ],
+      [
+       29,
+       "G",
+       "B♭"
+      ]
+     ],
+     [
+      [
+       0,
+       "C",
+       "E♭"
+      ],
+      [
+       2,
+       "G",
+       "B♭"
+      ],
+      [
+       6,
+       "D",
+       "F"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Ni sawa kutoweza, …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "E♭"
+      ],
+      [
+       12,
+       "G",
+       "B♭"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "",
+    "lines": [
+     "Mbele zako hakuna ugonjwa,",
+     "mbele zako hakuna uovu.",
+     "Uwepo wako unafunua",
+     "uzuri wa ukamilifu wako."
+    ],
+    "chords": [
+     [],
+     [
+      [
+       6,
+       "Em",
+       "Gm"
+      ],
+      [
+       18,
+       "G",
+       "B♭/F"
+      ],
+      [
+       20,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       1,
+       "C",
+       "E♭"
+      ],
+      [
+       8,
+       "G",
+       "B♭"
+      ]
+     ],
+     [
+      [
+       1,
+       "D",
+       "F"
+      ],
+      [
+       6,
+       "Em",
+       "Gm"
+      ],
+      [
+       9,
+       "D",
+       "F/A"
+      ],
+      [
+       10,
+       "G",
+       "B♭"
+      ],
+      [
+       14,
+       "Em",
+       "Gm"
+      ],
+      [
+       21,
+       "C",
+       "E♭"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Ni sawa kutoweza, …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "E♭"
+      ],
+      [
+       12,
+       "G",
+       "B♭"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 168,
+  "title": "Tokeni Kwake, Enyi Watu Wangu",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 5,
+  "chord_stats": [
+   18,
+   18
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Alikuwa bi arusi Aliyempenda,",
+     "ila alimwacha akizibadili sheria Zake,",
+     "na akidai kuwa kiongozi wa wanadamu wote,",
+     "akiwalewesha mataifa yote, ila 'takufa!"
+    ],
+    "chords": [
+     [
+      [
+       3,
+       "Am",
+       "Dm"
+      ],
+      [
+       18,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       1,
+       "Am",
+       "Dm"
+      ],
+      [
+       14,
+       "Dm",
+       "Gm"
+      ],
+      [
+       19,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       3,
+       "Am",
+       "Dm"
+      ],
+      [
+       8,
+       "Dm",
+       "Gm"
+      ],
+      [
+       17,
+       "Am",
+       "Dm"
+      ],
+      [
+       27,
+       "G",
+       "C"
+      ]
+     ],
+     [
+      [
+       5,
+       "Am",
+       "Dm"
+      ],
+      [
+       15,
+       "G",
+       "C"
+      ],
+      [
+       18,
+       "Am",
+       "Dm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Tokeni kwake watu wangu, msigombee madaraka.",
+     "Tokeni kwake watu wangu, kwenye machafuko.",
+     "Kweli huweka huru, Neno huleta umoja.",
+     "Mkipendana, watu wataona mwanifuata."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Dm",
+       "Gm"
+      ],
+      [
+       4,
+       "G",
+       "C"
+      ],
+      [
+       10,
+       "Am",
+       "Dm"
+      ],
+      [
+       25,
+       "Dm",
+       "Gm"
+      ],
+      [
+       37,
+       "Em",
+       "Am"
+      ]
+     ],
+     [
+      [
+       0,
+       "G7",
+       "C7"
+      ],
+      [
+       10,
+       "Am",
+       "Dm"
+      ],
+      [
+       25,
+       "F",
+       "B♭"
+      ],
+      [
+       39,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       3,
+       "C",
+       "F"
+      ],
+      [
+       19,
+       "Am",
+       "Dm"
+      ],
+      [
+       21,
+       "Dm",
+       "Gm"
+      ],
+      [
+       31,
+       "G7",
+       "C7"
+      ]
+     ],
+     [
+      [
+       5,
+       "Am",
+       "Dm"
+      ],
+      [
+       33,
+       "C",
+       "C"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Wanampenda Bwana kuliko uhai.",
+     "Hawawezi mwacha, wanayo moyoni sheria Yake.",
+     "Wanaongozwa na Mwana kondoo, alijinyenyekeza,",
+     "akawa mtii hadi msalaba, Yeye ni Mfalme."
+    ],
+    "chords": [
+     [
+      [
+       2,
+       "Am",
+       "Dm"
+      ],
+      [
+       19,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       2,
+       "Am",
+       "Dm"
+      ],
+      [
+       17,
+       "Dm",
+       "Gm"
+      ],
+      [
+       24,
+       "E",
+       "A"
+      ]
+     ],
+     [
+      [
+       2,
+       "Am",
+       "Dm"
+      ],
+      [
+       8,
+       "Dm",
+       "Gm"
+      ],
+      [
+       21,
+       "Am",
+       "Dm"
+      ],
+      [
+       30,
+       "G",
+       "C"
+      ]
+     ],
+     [
+      [
+       6,
+       "Am",
+       "Dm"
+      ],
+      [
+       13,
+       "G",
+       "C"
+      ],
+      [
+       17,
+       "Am",
+       "Dm"
+      ],
+      [
+       34,
+       "E7",
+       "A7"
+      ],
+      [
+       37,
+       "Dm",
+       "Gm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Tokeni kwake watu wangu, …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "G7",
+       "C7"
+      ],
+      [
+       10,
+       "Am",
+       "Dm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "",
+    "lines": [
+     "Sote tumeumbwa sawa, oh, oh,",
+     "na sote tuna haki sawa, oh, oh, oh,",
+     "kujitawala nd'o uhuru,",
+     "hakuna kutawala wengine."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "C"
+      ],
+      [
+       7,
+       "F",
+       "B♭"
+      ],
+      [
+       15,
+       "Am",
+       "Dm"
+      ],
+      [
+       25,
+       "C",
+       "F"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "G"
+      ],
+      [
+       3,
+       "Am",
+       "Dm"
+      ],
+      [
+       20,
+       "F",
+       "B♭"
+      ],
+      [
+       28,
+       "C",
+       "F"
+      ],
+      [
+       32,
+       "D",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "B♭"
+      ],
+      [
+       17,
+       "Dm7",
+       "Gm7"
+      ]
+     ],
+     [
+      [
+       2,
+       "G",
+       "C"
+      ],
+      [
+       21,
+       "Em",
+       "Am"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Tokeni kwake watu wangu, …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "G7",
+       "C7"
+      ],
+      [
+       10,
+       "Am",
+       "Dm"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 169,
+  "title": "Kitu Cha Kutoa",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   26,
+   27
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Sote tuna cha kutoa kwa watu walio nasi,",
+     "usifikiri: \"Sistahili, ni maskini, sina kitu!\"",
+     "Sote tuna cha kutoa, kila mtu duniani,",
+     "na hii nd'o thamani ya maisha."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "Csus4/D",
+       "Dsus4/E"
+      ],
+      [
+       26,
+       "C9/E",
+       "D9/F♯"
+      ],
+      [
+       37,
+       "F9",
+       "G9"
+      ]
+     ],
+     [
+      [
+       1,
+       "C/G",
+       "D/A"
+      ],
+      [
+       14,
+       "C/A",
+       "D/B"
+      ],
+      [
+       26,
+       "Dsus4",
+       "Esus4"
+      ],
+      [
+       31,
+       "D7",
+       "E7"
+      ],
+      [
+       35,
+       "G4",
+       "A4"
+      ],
+      [
+       42,
+       "G7",
+       "A7"
+      ]
+     ],
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "Csus4/D",
+       "Dsus4/E"
+      ],
+      [
+       26,
+       "C9/E",
+       "D9/F♯"
+      ],
+      [
+       35,
+       "F9",
+       "G9"
+      ]
+     ],
+     [
+      [
+       26,
+       "C",
+       "C"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Laweza kuwa tabasamu jambo dogo la kujali.",
+     "Kadi ndogo, kutia moyo, muda wa pamoja.",
+     "Mwingine huhitaji sikio tu, au pesa ndogo tu.",
+     "Aliyekata tamaa hufurahi akijua kwamba upo pale!"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "C"
+      ],
+      [
+       2,
+       "F",
+       "G"
+      ],
+      [
+       14,
+       "C/E",
+       "D/F♯"
+      ],
+      [
+       27,
+       "Dm7",
+       "Em7"
+      ],
+      [
+       35,
+       "G6",
+       "A6"
+      ],
+      [
+       39,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       2,
+       "Am7",
+       "Bm7"
+      ],
+      [
+       8,
+       "B7",
+       "C♯7"
+      ],
+      [
+       14,
+       "Em",
+       "F♯m"
+      ],
+      [
+       20,
+       "Em/D",
+       "F♯m/E"
+      ],
+      [
+       24,
+       "Em/C♯",
+       "F♯m/D♯"
+      ],
+      [
+       32,
+       "F♯7/A♯",
+       "G♯7/B♯"
+      ],
+      [
+       36,
+       "C/A",
+       "D/B"
+      ]
+     ],
+     [
+      [
+       0,
+       "D7",
+       "E7"
+      ],
+      [
+       3,
+       "G",
+       "A"
+      ],
+      [
+       11,
+       "G7",
+       "A7"
+      ],
+      [
+       18,
+       "C",
+       "D"
+      ],
+      [
+       31,
+       "C7/E",
+       "D7/F♯"
+      ],
+      [
+       42,
+       "F9",
+       "G9"
+      ]
+     ],
+     [
+      [
+       3,
+       "C/G",
+       "D/A"
+      ],
+      [
+       20,
+       "Am/F♯",
+       "Bm/G♯"
+      ],
+      [
+       30,
+       "Dm",
+       "Em"
+      ],
+      [
+       35,
+       "Em",
+       "F♯m"
+      ],
+      [
+       39,
+       "F",
+       "G"
+      ],
+      [
+       40,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       43,
+       "G7",
+       "A7"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Sote tuna cha kutoa …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "Csus4/D",
+       "Dsus4/E"
+      ],
+      [
+       16,
+       "C9/E",
+       "D9/F♯"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Waweza kutoa mvuto, mkono kutia nguvu,",
+     "kufariji wenye maumivu, kutoa amani.",
+     "Kwa mtu mpweke uwe rafiki; mgonjwa mtunze.",
+     "Je, unaye mtu anayekujali? Mwambie Asante!"
+    ],
+    "chords": [
+     [
+      [
+       2,
+       "F",
+       "G"
+      ],
+      [
+       13,
+       "C/E",
+       "D/F♯"
+      ],
+      [
+       23,
+       "Dm7",
+       "Em7"
+      ],
+      [
+       30,
+       "G6",
+       "A6"
+      ],
+      [
+       35,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       2,
+       "Am7",
+       "Bm7"
+      ],
+      [
+       6,
+       "B7",
+       "C♯7"
+      ],
+      [
+       11,
+       "Em",
+       "F♯m"
+      ],
+      [
+       20,
+       "Em/D",
+       "F♯m/E"
+      ],
+      [
+       24,
+       "Em/C♯",
+       "F♯m/D♯"
+      ],
+      [
+       30,
+       "F♯7/A♯",
+       "G♯7/B♯"
+      ],
+      [
+       33,
+       "C/A",
+       "D/B"
+      ]
+     ],
+     [
+      [
+       0,
+       "D7",
+       "E7"
+      ],
+      [
+       4,
+       "G",
+       "A"
+      ],
+      [
+       12,
+       "G7",
+       "A7"
+      ],
+      [
+       16,
+       "C",
+       "D"
+      ],
+      [
+       27,
+       "C7/E",
+       "D7/F♯"
+      ],
+      [
+       38,
+       "F9",
+       "G9"
+      ]
+     ],
+     [
+      [
+       4,
+       "C/G",
+       "D/A"
+      ],
+      [
+       15,
+       "Am/F♯",
+       "Bm/G♯"
+      ],
+      [
+       27,
+       "Dm",
+       "Em"
+      ],
+      [
+       30,
+       "Em",
+       "F♯m"
+      ],
+      [
+       33,
+       "F",
+       "G"
+      ],
+      [
+       35,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       36,
+       "G7",
+       "A7"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Sote tuna cha kutoa kwa watu walio nasi,",
+     "usifikiri: \"Sistahili, ni maskini, sina kitu!\"",
+     "Sote tuna cha kutoa, sote kwa namna yetu,",
+     "na hii nd'o furaha ya maisha."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "Csus4/D",
+       "Dsus4/E"
+      ],
+      [
+       26,
+       "C9/E",
+       "D9/F♯"
+      ],
+      [
+       37,
+       "F9",
+       "G9"
+      ]
+     ],
+     [
+      [
+       1,
+       "C/G",
+       "D/A"
+      ],
+      [
+       14,
+       "C/A",
+       "D/B"
+      ],
+      [
+       26,
+       "Dsus4",
+       "Esus4"
+      ],
+      [
+       31,
+       "D7",
+       "E7"
+      ],
+      [
+       35,
+       "G4",
+       "A4"
+      ],
+      [
+       42,
+       "G7",
+       "A7"
+      ]
+     ],
+     [],
+     [
+      [
+       25,
+       "C",
+       "C"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Mungu anatupa baraka, na neema kila siku.",
+     "Na kwa njia ya mwana wake, atuosha dhambi.",
+     "Atufanya kuwa watoto wake; Alikufa tuishi.",
+     "Na ndio maana twajali wengine.",
+     "Heri watoao!"
+    ],
+    "chords": [
+     [
+      [
+       2,
+       "F",
+       "G"
+      ],
+      [
+       14,
+       "C/E",
+       "D/F♯"
+      ],
+      [
+       27,
+       "Dm7",
+       "Em7"
+      ],
+      [
+       33,
+       "G6",
+       "A6"
+      ],
+      [
+       38,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       3,
+       "Am7",
+       "Bm7"
+      ],
+      [
+       10,
+       "B7",
+       "C♯7"
+      ],
+      [
+       15,
+       "Em",
+       "F♯m"
+      ],
+      [
+       23,
+       "Em/D",
+       "F♯m/E"
+      ],
+      [
+       27,
+       "Em/C♯",
+       "F♯m/D♯"
+      ],
+      [
+       31,
+       "F♯7/A♯",
+       "G♯7/B♯"
+      ],
+      [
+       38,
+       "C/A",
+       "D/B"
+      ]
+     ],
+     [
+      [
+       0,
+       "D7",
+       "E7"
+      ],
+      [
+       1,
+       "G",
+       "A"
+      ],
+      [
+       9,
+       "G7",
+       "A7"
+      ],
+      [
+       14,
+       "C",
+       "D"
+      ],
+      [
+       30,
+       "C7/E",
+       "D7/F♯"
+      ],
+      [
+       38,
+       "F9",
+       "G9"
+      ]
+     ],
+     [
+      [
+       3,
+       "C/G",
+       "D/A"
+      ],
+      [
+       17,
+       "Am/F♯",
+       "Bm/G♯"
+      ],
+      [
+       27,
+       "Dm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       2,
+       "Em",
+       "F♯m"
+      ],
+      [
+       5,
+       "F",
+       "G"
+      ],
+      [
+       9,
+       "G7",
+       "A7"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Sote tuna cha kutoa kwa watu walio nasi,",
+     "usifikiri: \"Sistahili, ni maskini, sina kitu!\"",
+     "Sote tuna cha kutoa, kila mtu duniani,",
+     "na hili nd'o apendalo Mungu.",
+     "Ndiyo, hili ndilo apendalo Mungu."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "Csus4/D",
+       "Dsus4/E"
+      ],
+      [
+       26,
+       "C9/E",
+       "D9/F♯"
+      ],
+      [
+       37,
+       "F9",
+       "G9"
+      ]
+     ],
+     [
+      [
+       1,
+       "C/G",
+       "D/A"
+      ],
+      [
+       14,
+       "C/A",
+       "D/B"
+      ],
+      [
+       26,
+       "Dsus4",
+       "Esus4"
+      ],
+      [
+       31,
+       "D7",
+       "E7"
+      ],
+      [
+       35,
+       "G4",
+       "A4"
+      ],
+      [
+       42,
+       "G7",
+       "A7"
+      ]
+     ],
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "Csus4/D",
+       "Dsus4/E"
+      ],
+      [
+       26,
+       "C9/E",
+       "D9/F♯"
+      ],
+      [
+       35,
+       "F9",
+       "G9"
+      ]
+     ],
+     [
+      [
+       24,
+       "C",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D7",
+       "E7"
+      ],
+      [
+       7,
+       "C/G",
+       "D/A"
+      ],
+      [
+       18,
+       "Dm7",
+       "Em7"
+      ],
+      [
+       24,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       27,
+       "G7",
+       "A7"
+      ],
+      [
+       29,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 170,
+  "title": "Tabia Yake Ndio Ufunguo",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 5,
+  "chord_stats": [
+   15,
+   16
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Ulinitoa Misri, nchi ile utumwani.",
+     "Sasa ni huru. Sasa ni huru."
+    ],
+    "chords": [
+     [
+      [
+       3,
+       "Em",
+       "Am"
+      ],
+      [
+       17,
+       "D",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "C",
+       "F"
+      ],
+      [
+       14,
+       "Am",
+       "Dm"
+      ],
+      [
+       24,
+       "D",
+       "G"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Ulinifundisha jangwani mafundisho",
+     "ya msingi ya kimbingu, ya kimbingu."
+    ],
+    "chords": [
+     [
+      [
+       3,
+       "Em",
+       "Am"
+      ],
+      [
+       25,
+       "D",
+       "G"
+      ]
+     ],
+     [
+      [
+       3,
+       "Bm",
+       "Em"
+      ],
+      [
+       10,
+       "C",
+       "F"
+      ],
+      [
+       23,
+       "Am",
+       "Dm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Pendo lake hutusukuma sisi hata Yeye,",
+     "hunyenyekea, hutii sheria.",
+     "Imeandikwa mioyoni mwetu,",
+     "kwenye msalaba na kiti cha enzi."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Bm",
+       "Em"
+      ],
+      [
+       15,
+       "G",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "Em",
+       "Am"
+      ],
+      [
+       8,
+       "A(sus2)",
+       "D(sus2)"
+      ],
+      [
+       24,
+       "D",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "D(sus4)",
+       "G(sus4)"
+      ],
+      [
+       7,
+       "G",
+       "C"
+      ],
+      [
+       22,
+       "Em",
+       "Am"
+      ]
+     ],
+     [
+      [
+       0,
+       "Em",
+       "Am"
+      ],
+      [
+       12,
+       "C",
+       "F"
+      ],
+      [
+       28,
+       "G",
+       "G"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Ulimtoa Mwana, maumivu hukukwepa.",
+     "Tabia Yako ililishinda."
+    ],
+    "chords": [
+     [
+      [
+       3,
+       "Em",
+       "Am"
+      ],
+      [
+       17,
+       "D",
+       "G"
+      ]
+     ],
+     []
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Pendo lake hutusukuma …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Em",
+       "Am"
+      ],
+      [
+       15,
+       "Cmaj7",
+       "Fmaj7"
+      ],
+      [
+       19,
+       "G",
+       "C"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "",
+    "lines": [
+     "Bwana wa mabwana ni mtumishi, Hakuna matabaka.",
+     "Bwana wa mabwana ni mtumishi, Tabia Yake ni ufunguo."
+    ],
+    "chords": [
+     [
+      [
+       9,
+       "Am",
+       "Dm"
+      ],
+      [
+       20,
+       "G",
+       "C"
+      ],
+      [
+       34,
+       "Em",
+       "Am"
+      ],
+      [
+       43,
+       "D",
+       "G"
+      ]
+     ],
+     [
+      [
+       3,
+       "Am",
+       "Dm"
+      ],
+      [
+       17,
+       "Em",
+       "Am"
+      ],
+      [
+       30,
+       "C",
+       "F"
+      ],
+      [
+       50,
+       "D",
+       "G"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Pendo lake hutusukuma …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Em",
+       "Am"
+      ],
+      [
+       15,
+       "Cmaj7",
+       "Fmaj7"
+      ],
+      [
+       19,
+       "G",
+       "C"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "",
+    "lines": [
+     "Pendo lake hutusukuma sisi hata Yeye,",
+     "Pendo lake hutusukuma."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Bm",
+       "Em"
+      ],
+      [
+       15,
+       "G",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "Em",
+       "Am"
+      ],
+      [
+       15,
+       "Cmaj7",
+       "Fmaj7"
+      ],
+      [
+       19,
+       "G",
+       "C"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 171,
+  "title": "Wewe ni Wake",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   12,
+   12
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "We' si yatima, na si mtumwa.",
+     "Ndugu yako ana uwezo.",
+     "Ulipotea. Alijitoa.",
+     "We' ni Wake, na Yeye ni wa Kwako."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       11,
+       "C/G",
+       "D/A"
+      ],
+      [
+       15,
+       "D/G",
+       "E/A"
+      ],
+      [
+       24,
+       "C/G",
+       "D/A"
+      ]
+     ],
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       8,
+       "D/F♯",
+       "E/G♯"
+      ],
+      [
+       12,
+       "Em",
+       "F♯m"
+      ],
+      [
+       15,
+       "Asus4",
+       "Bsus4"
+      ],
+      [
+       16,
+       "A7",
+       "B7"
+      ],
+      [
+       18,
+       "Dsus4",
+       "Esus4"
+      ]
+     ],
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       5,
+       "G7",
+       "A7"
+      ],
+      [
+       7,
+       "C",
+       "D"
+      ],
+      [
+       17,
+       "E♭",
+       "F"
+      ]
+     ],
+     [
+      [
+       9,
+       "G/D",
+       "A/E"
+      ],
+      [
+       18,
+       "Am",
+       "Bm"
+      ],
+      [
+       27,
+       "D7",
+       "E7"
+      ],
+      [
+       30,
+       "G",
+       "A"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Na Neno lake lina nguvu.",
+     "Hauihisi ila amini.",
+     "Ukilitumia, utaona",
+     "lina nguvu, kubwa na linatenda."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       8,
+       "C/G",
+       "D/A"
+      ],
+      [
+       10,
+       "D/G",
+       "E/A"
+      ],
+      [
+       21,
+       "C/G",
+       "D/A"
+      ]
+     ],
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       6,
+       "D/F♯",
+       "E/G♯"
+      ],
+      [
+       10,
+       "Em",
+       "F♯m"
+      ],
+      [
+       13,
+       "Asus4",
+       "Bsus4"
+      ],
+      [
+       14,
+       "A7",
+       "B7"
+      ],
+      [
+       16,
+       "Dsus4",
+       "Esus4"
+      ]
+     ],
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       7,
+       "G7",
+       "A7"
+      ],
+      [
+       9,
+       "C",
+       "D"
+      ],
+      [
+       16,
+       "E♭",
+       "F"
+      ]
+     ],
+     [
+      [
+       8,
+       "G/D",
+       "A/E"
+      ],
+      [
+       18,
+       "Am",
+       "Bm"
+      ],
+      [
+       25,
+       "D7",
+       "E7"
+      ],
+      [
+       27,
+       "G",
+       "A"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Hebu furahi, kwa sababu",
+     "kwa nguvu zake una nguvu.",
+     "Usiziamini hisia zako,",
+     "bali njia ya Kristo hadi mwisho."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       7,
+       "C/G",
+       "D/A"
+      ],
+      [
+       13,
+       "D/G",
+       "E/A"
+      ],
+      [
+       21,
+       "C/G",
+       "D/A"
+      ]
+     ],
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       10,
+       "D/F♯",
+       "E/G♯"
+      ],
+      [
+       15,
+       "Em",
+       "F♯m"
+      ],
+      [
+       16,
+       "Asus4",
+       "Bsus4"
+      ],
+      [
+       19,
+       "A7",
+       "B7"
+      ],
+      [
+       22,
+       "Dsus4",
+       "Esus4"
+      ]
+     ],
+     [
+      [
+       0,
+       "G",
+       "A"
+      ],
+      [
+       6,
+       "G7",
+       "A7"
+      ],
+      [
+       8,
+       "C",
+       "D"
+      ],
+      [
+       19,
+       "E♭",
+       "F"
+      ]
+     ],
+     [
+      [
+       8,
+       "G/D",
+       "A/E"
+      ],
+      [
+       16,
+       "Am",
+       "Bm"
+      ],
+      [
+       25,
+       "D7",
+       "E7"
+      ],
+      [
+       28,
+       "G",
+       "A"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 172,
+  "title": "Njia ya Kupenda",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 4,
+  "chord_stats": [
+   15,
+   15
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Tukiziacha haki zetu na kuacha majivuno,",
+     "tukiacha kujitetea na tukitumaini,",
+     "tukichagua kutokukwazwa, sababu twajua twalindwa,",
+     "twafa na Kristo huishi."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "Am",
+       "C♯m"
+      ],
+      [
+       13,
+       "G",
+       "B"
+      ],
+      [
+       33,
+       "Am",
+       "C♯m"
+      ]
+     ],
+     [
+      [
+       11,
+       "G6",
+       "B6"
+      ],
+      [
+       19,
+       "E7",
+       "G♯7"
+      ],
+      [
+       28,
+       "Am",
+       "C♯m"
+      ]
+     ],
+     [
+      [
+       9,
+       "G",
+       "B"
+      ],
+      [
+       32,
+       "Am",
+       "C♯m"
+      ]
+     ],
+     [
+      [
+       3,
+       "Em",
+       "G♯m"
+      ],
+      [
+       9,
+       "Dm",
+       "F♯m"
+      ],
+      [
+       12,
+       "G",
+       "B"
+      ],
+      [
+       19,
+       "Am",
+       "C♯m"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Huwa inauma tunapojinyima kujivuna,",
+     "huwa tunaumia tunapojishusha",
+     "ili kuiishi njia ya kupenda."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "C♯m"
+      ],
+      [
+       9,
+       "G",
+       "B"
+      ]
+     ],
+     [
+      [
+       0,
+       "Am",
+       "C♯m"
+      ],
+      [
+       2,
+       "Fmaj7",
+       "Amaj7"
+      ],
+      [
+       12,
+       "G",
+       "B"
+      ],
+      [
+       16,
+       "Em",
+       "G♯m"
+      ],
+      [
+       25,
+       "Am",
+       "C♯m"
+      ]
+     ],
+     [
+      [
+       12,
+       "F",
+       "A"
+      ],
+      [
+       24,
+       "C",
+       "C"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Tukichagua kusema kweli hata kama kwa hasara,",
+     "tukivua kuigiza na kuvaa uhalisi,",
+     "tukichagua kupenda sababu twajua twapendwa,",
+     "twafa na Kristo huishi."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "Am",
+       "C♯m"
+      ],
+      [
+       13,
+       "G",
+       "B"
+      ],
+      [
+       38,
+       "Am",
+       "C♯m"
+      ]
+     ],
+     [
+      [
+       10,
+       "G6",
+       "B6"
+      ],
+      [
+       16,
+       "E7",
+       "G♯7"
+      ],
+      [
+       26,
+       "Am",
+       "C♯m"
+      ]
+     ],
+     [
+      [
+       7,
+       "G",
+       "B"
+      ],
+      [
+       26,
+       "Am",
+       "C♯m"
+      ]
+     ],
+     [
+      [
+       3,
+       "Em",
+       "G♯m"
+      ],
+      [
+       9,
+       "Dm",
+       "F♯m"
+      ],
+      [
+       12,
+       "G",
+       "B"
+      ],
+      [
+       19,
+       "Am",
+       "C♯m"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Huwa inauma …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "C♯m"
+      ],
+      [
+       9,
+       "G",
+       "B"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "",
+    "lines": [
+     "Ooh wapende watu, teteaneni, unganeni.",
+     "Ooh wapende watu, teteaneni, unganeni."
+    ],
+    "chords": [
+     [
+      [
+       6,
+       "Am",
+       "C♯m"
+      ],
+      [
+       14,
+       "G",
+       "B"
+      ],
+      [
+       22,
+       "Fmaj7",
+       "Amaj7"
+      ],
+      [
+       35,
+       "E",
+       "G♯"
+      ]
+     ],
+     [
+      [
+       6,
+       "Am",
+       "C♯m"
+      ],
+      [
+       14,
+       "G",
+       "B"
+      ],
+      [
+       22,
+       "Fmaj7",
+       "Amaj7"
+      ],
+      [
+       35,
+       "E",
+       "G♯"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Huwa inauma …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "C♯m"
+      ],
+      [
+       9,
+       "G",
+       "B"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 173,
+  "title": "Karamu ya Arusi ya Mwanakondoo",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   24,
+   24
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Katika arusi mbinguni tukiwa na Yesu,",
+     "sote tuliolia na kutengwa na ulimwengu,",
+     "hatutakuwa na wazo la majaribu yetu,",
+     "mbele ya mateso yake, aliyemwaga damu."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       24,
+       "F",
+       "G"
+      ],
+      [
+       34,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       5,
+       "C",
+       "D"
+      ],
+      [
+       12,
+       "Am",
+       "Bm"
+      ],
+      [
+       21,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       35,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       19,
+       "Em",
+       "F♯m"
+      ],
+      [
+       24,
+       "F",
+       "G"
+      ],
+      [
+       33,
+       "F♯dim",
+       "Fdim"
+      ]
+     ],
+     [
+      [
+       6,
+       "C",
+       "D"
+      ],
+      [
+       16,
+       "Am",
+       "Bm"
+      ],
+      [
+       25,
+       "G",
+       "A"
+      ],
+      [
+       30,
+       "F",
+       "G"
+      ],
+      [
+       35,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "",
+    "lines": [
+     "Ndugu waliofufuliwa wakituuliza",
+     "baada ya wao kufa nini kilitupata,",
+     "hatutataja dhiki au tuliyoyafanya,",
+     "shangwe tu za Haleluya, kwa Baba na kwa Mwana."
+    ],
+    "chords": [
+     [
+      [
+       6,
+       "C",
+       "D"
+      ],
+      [
+       22,
+       "F",
+       "G"
+      ],
+      [
+       29,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       3,
+       "C",
+       "D"
+      ],
+      [
+       13,
+       "Am",
+       "Bm"
+      ],
+      [
+       23,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       31,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       17,
+       "Em",
+       "F♯m"
+      ],
+      [
+       22,
+       "F",
+       "G"
+      ],
+      [
+       30,
+       "F♯dim",
+       "Fdim"
+      ]
+     ],
+     [
+      [
+       8,
+       "C",
+       "D"
+      ],
+      [
+       18,
+       "Am",
+       "Bm"
+      ],
+      [
+       30,
+       "G",
+       "A"
+      ],
+      [
+       36,
+       "F",
+       "G"
+      ],
+      [
+       43,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Tumsifu Yeye pekee, Asiyebadilika.",
+     "Vingine vyote ni tupu tukivilinganisha.",
+     "\"Haleluya\", na tuimbe! \"Haleluya\" milele!",
+     "Tuzitupe taji zetu mbele ya Mwanakondoo."
+    ],
+    "chords": [
+     [
+      [
+       5,
+       "Am",
+       "Bm"
+      ],
+      [
+       23,
+       "F",
+       "G"
+      ]
+     ],
+     [
+      [
+       5,
+       "C",
+       "D"
+      ],
+      [
+       17,
+       "F9/A",
+       "G9/B"
+      ],
+      [
+       26,
+       "Dm",
+       "Em"
+      ],
+      [
+       35,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       5,
+       "Am",
+       "Bm"
+      ],
+      [
+       28,
+       "D/F♯",
+       "E/G♯"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "G"
+      ],
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "F",
+       "G"
+      ],
+      [
+       25,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       31,
+       "F",
+       "G"
+      ],
+      [
+       35,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Kinachobaki ni kukumbuka kafara Yake;",
+     "alama za misumari zinatueleza sote.",
+     "Sasa anaona thawabu ya mateso Yake,",
+     "kaburi halina nguvu kama furaha Yake."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       25,
+       "F",
+       "G"
+      ],
+      [
+       34,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       3,
+       "C",
+       "D"
+      ],
+      [
+       13,
+       "Am",
+       "Bm"
+      ],
+      [
+       22,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       32,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       5,
+       "C",
+       "D"
+      ],
+      [
+       17,
+       "Em",
+       "F♯m"
+      ],
+      [
+       23,
+       "F",
+       "G"
+      ],
+      [
+       32,
+       "F♯dim",
+       "Fdim"
+      ]
+     ],
+     [
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "Am",
+       "Bm"
+      ],
+      [
+       25,
+       "G",
+       "A"
+      ],
+      [
+       29,
+       "F",
+       "G"
+      ],
+      [
+       34,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "",
+    "lines": [
+     "Kisha Yesu anatuita: \"Njoni mjionee.",
+     "Nitajifunga na kuwatumikia mwenyewe.",
+     "Ona kwa ajili yenu chakula ki mezani,",
+     "Nataka tule pamoja, kama nilivyoahidi.\""
+    ],
+    "chords": [
+     [
+      [
+       6,
+       "C",
+       "D"
+      ],
+      [
+       25,
+       "F",
+       "G"
+      ],
+      [
+       34,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       15,
+       "Am",
+       "Bm"
+      ],
+      [
+       23,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       33,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       19,
+       "Em",
+       "F♯m"
+      ],
+      [
+       24,
+       "F",
+       "G"
+      ],
+      [
+       32,
+       "F♯dim",
+       "Fdim"
+      ]
+     ],
+     [
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       14,
+       "Am",
+       "Bm"
+      ],
+      [
+       25,
+       "G",
+       "A"
+      ],
+      [
+       32,
+       "F",
+       "G"
+      ],
+      [
+       35,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Sasa Mungu ameshautwaa ufalme wake.",
+     "Na arusi yahitimisha kusubiri kote!",
+     "Bibi arusi wa Yesu kavikwa, kapendeza.",
+     "Amempata kwa pendo, Yerusalemu mpya."
+    ],
+    "chords": [
+     [
+      [
+       5,
+       "C",
+       "D"
+      ],
+      [
+       23,
+       "F",
+       "G"
+      ],
+      [
+       32,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       11,
+       "Am",
+       "Bm"
+      ],
+      [
+       21,
+       "Gsus4",
+       "Asus4"
+      ],
+      [
+       32,
+       "G",
+       "A"
+      ]
+     ],
+     [
+      [
+       5,
+       "C",
+       "D"
+      ],
+      [
+       19,
+       "Em",
+       "F♯m"
+      ],
+      [
+       23,
+       "F",
+       "G"
+      ],
+      [
+       35,
+       "F♯dim",
+       "Fdim"
+      ]
+     ],
+     [
+      [
+       3,
+       "C",
+       "D"
+      ],
+      [
+       13,
+       "Am",
+       "Bm"
+      ],
+      [
+       24,
+       "G",
+       "A"
+      ],
+      [
+       28,
+       "F",
+       "G"
+      ],
+      [
+       32,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 174,
+  "title": "Kujihurumia Nafsi",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 5,
+  "chord_stats": [
+   18,
+   18
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Kujihurumia nafsi kwapofusha macho yangu.",
+     "Naogopa, amenipa karama nimezifuja.",
+     "Oh ni nani aniponye jinsi ninavyojisikia?"
+    ],
+    "chords": [
+     [
+      [
+       6,
+       "D",
+       "G"
+      ],
+      [
+       14,
+       "Bm",
+       "Em"
+      ],
+      [
+       25,
+       "G",
+       "C"
+      ],
+      [
+       37,
+       "A",
+       "D"
+      ]
+     ],
+     [
+      [
+       5,
+       "D",
+       "G"
+      ],
+      [
+       12,
+       "A7",
+       "D7"
+      ],
+      [
+       14,
+       "Bm",
+       "Em"
+      ],
+      [
+       17,
+       "D",
+       "G"
+      ],
+      [
+       21,
+       "A7",
+       "D7"
+      ],
+      [
+       24,
+       "G",
+       "C"
+      ],
+      [
+       32,
+       "Em7",
+       "Am7"
+      ]
+     ],
+     [
+      [
+       3,
+       "A7",
+       "D7"
+      ],
+      [
+       8,
+       "D",
+       "G"
+      ],
+      [
+       16,
+       "Bm",
+       "Em"
+      ],
+      [
+       28,
+       "Gmaj7",
+       "Cmaj7"
+      ],
+      [
+       30,
+       "G",
+       "C"
+      ],
+      [
+       37,
+       "A7",
+       "D7"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Namwomba Bwana anitakase,",
+     "nitembee kwa imani, si hisia.",
+     "Nitambue mimi ndio chanzo",
+     "kulaumu huongeza tatizo. Hesabu mbaraka.",
+     "Ufanye wajibu wa karibu.",
+     "Kujishughulisha kwaniponya. Mfurahie Bwana!"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "D",
+       "G"
+      ],
+      [
+       16,
+       "G",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "A",
+       "D"
+      ],
+      [
+       20,
+       "D",
+       "G"
+      ],
+      [
+       25,
+       "A7",
+       "D7"
+      ],
+      [
+       27,
+       "D",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "E",
+       "A"
+      ],
+      [
+       14,
+       "A",
+       "D"
+      ]
+     ],
+     [
+      [
+       0,
+       "B7",
+       "E7"
+      ],
+      [
+       14,
+       "E",
+       "A"
+      ],
+      [
+       25,
+       "G",
+       "C"
+      ],
+      [
+       35,
+       "A7",
+       "D7"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "G"
+      ],
+      [
+       14,
+       "G",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "G"
+      ],
+      [
+       10,
+       "Fdim",
+       "B♭dim"
+      ],
+      [
+       16,
+       "Em7",
+       "Am7"
+      ],
+      [
+       21,
+       "Gm6",
+       "Cm6"
+      ],
+      [
+       31,
+       "D",
+       "G"
+      ],
+      [
+       33,
+       "G",
+       "C"
+      ],
+      [
+       35,
+       "A7",
+       "D7"
+      ],
+      [
+       40,
+       "D",
+       "G"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Kuinua nafsi yangu kwa huruma ni utumwa.",
+     "Sifanani naye Bwana. Kuwa huru ninataka.",
+     "Oh ni nani abadili jinsi ninavyojisikia?"
+    ],
+    "chords": [
+     [
+      [
+       5,
+       "D",
+       "G"
+      ],
+      [
+       15,
+       "Bm",
+       "Em"
+      ],
+      [
+       27,
+       "G",
+       "C"
+      ],
+      [
+       36,
+       "A",
+       "D"
+      ]
+     ],
+     [
+      [
+       6,
+       "D",
+       "G"
+      ],
+      [
+       14,
+       "A7",
+       "D7"
+      ],
+      [
+       17,
+       "Bm",
+       "Em"
+      ],
+      [
+       21,
+       "D",
+       "G"
+      ],
+      [
+       26,
+       "A7",
+       "D7"
+      ],
+      [
+       28,
+       "G",
+       "C"
+      ],
+      [
+       37,
+       "Em7",
+       "Am7"
+      ]
+     ],
+     [
+      [
+       3,
+       "A7",
+       "D7"
+      ],
+      [
+       8,
+       "D",
+       "G"
+      ],
+      [
+       16,
+       "Bm",
+       "Em"
+      ],
+      [
+       27,
+       "Gmaj7",
+       "Cmaj7"
+      ],
+      [
+       29,
+       "G",
+       "C"
+      ],
+      [
+       36,
+       "A7",
+       "D7"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Kwa imani ninadai ushindi Wake ni wangu,",
+     "Ananipa tena upya vyote nilivyopoteza.",
+     "Anaweza kuniponya jinsi ninavyojisikia!"
+    ],
+    "chords": [
+     [
+      [
+       7,
+       "D",
+       "G"
+      ],
+      [
+       16,
+       "Bm",
+       "Em"
+      ],
+      [
+       26,
+       "G",
+       "C"
+      ],
+      [
+       36,
+       "A",
+       "D"
+      ]
+     ],
+     [
+      [
+       5,
+       "D",
+       "G"
+      ],
+      [
+       13,
+       "A7",
+       "D7"
+      ],
+      [
+       14,
+       "Bm",
+       "Em"
+      ],
+      [
+       18,
+       "D",
+       "G"
+      ],
+      [
+       24,
+       "A7",
+       "D7"
+      ],
+      [
+       26,
+       "G",
+       "C"
+      ],
+      [
+       35,
+       "Em7",
+       "Am7"
+      ]
+     ],
+     [
+      [
+       1,
+       "A7",
+       "D7"
+      ],
+      [
+       5,
+       "D",
+       "G"
+      ],
+      [
+       14,
+       "Bm",
+       "Em"
+      ],
+      [
+       26,
+       "Gmaj7",
+       "Cmaj7"
+      ],
+      [
+       28,
+       "G",
+       "C"
+      ],
+      [
+       35,
+       "A7",
+       "D7"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "4",
+    "lines": [
+     "Nimefichwa. Nafuata njia Aliyoipita.",
+     "Siogopi kwa lolote kwani Kristo ndiye yote.",
+     "Anaweza kubadili jinsi ninavyojisikia!"
+    ],
+    "chords": [
+     [
+      [
+       6,
+       "D",
+       "G"
+      ],
+      [
+       17,
+       "Bm",
+       "Em"
+      ],
+      [
+       26,
+       "G",
+       "C"
+      ],
+      [
+       33,
+       "A",
+       "D"
+      ]
+     ],
+     [
+      [
+       5,
+       "D",
+       "G"
+      ],
+      [
+       14,
+       "A7",
+       "D7"
+      ],
+      [
+       16,
+       "Bm",
+       "Em"
+      ],
+      [
+       19,
+       "D",
+       "G"
+      ],
+      [
+       25,
+       "A7",
+       "D7"
+      ],
+      [
+       28,
+       "G",
+       "C"
+      ],
+      [
+       40,
+       "Em7",
+       "Am7"
+      ]
+     ],
+     [
+      [
+       1,
+       "A7",
+       "D7"
+      ],
+      [
+       5,
+       "D",
+       "G"
+      ],
+      [
+       14,
+       "Bm",
+       "Em"
+      ],
+      [
+       25,
+       "Gmaj7",
+       "Cmaj7"
+      ],
+      [
+       27,
+       "G",
+       "C"
+      ],
+      [
+       34,
+       "A7",
+       "D7"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 175,
+  "title": "Mtumwa Anayeteseka",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   15,
+   15
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Alidharauliwa na watu,",
+     "Mtu wa huzuni na mateso,",
+     "tulijificha tusimtazame,",
+     "Alidharauliwa."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       6,
+       "F",
+       "G"
+      ],
+      [
+       11,
+       "G",
+       "A"
+      ],
+      [
+       19,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       1,
+       "F",
+       "G"
+      ],
+      [
+       4,
+       "C",
+       "D"
+      ],
+      [
+       7,
+       "G",
+       "A"
+      ],
+      [
+       14,
+       "C",
+       "D"
+      ],
+      [
+       17,
+       "G/B",
+       "A/C♯"
+      ],
+      [
+       21,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       2,
+       "F",
+       "G"
+      ],
+      [
+       8,
+       "G",
+       "A"
+      ],
+      [
+       12,
+       "F",
+       "G"
+      ],
+      [
+       14,
+       "C",
+       "D"
+      ],
+      [
+       16,
+       "G/B",
+       "A/C♯"
+      ],
+      [
+       21,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       6,
+       "F",
+       "G"
+      ],
+      [
+       11,
+       "G",
+       "A"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Alizichukua, huzuni zetu Alibeba.",
+     "Alizichukua, huzuni zetu Alibeba.",
+     "Huzuni zetu Alibeba."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "Bm"
+      ],
+      [
+       10,
+       "Em",
+       "F♯m"
+      ],
+      [
+       17,
+       "F",
+       "G"
+      ],
+      [
+       25,
+       "G",
+       "A"
+      ],
+      [
+       30,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       0,
+       "Am",
+       "Bm"
+      ],
+      [
+       10,
+       "Em",
+       "F♯m"
+      ],
+      [
+       17,
+       "F",
+       "G"
+      ],
+      [
+       25,
+       "G",
+       "A"
+      ],
+      [
+       30,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "G"
+      ],
+      [
+       12,
+       "G",
+       "A"
+      ],
+      [
+       17,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Kwa makosa yetu Aliteswa,",
+     "kwa dhambi zetu aliuawa.",
+     "Ni adhabu ya amani yetu,",
+     "Alipigwa tupone."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       8,
+       "F",
+       "G"
+      ],
+      [
+       16,
+       "G",
+       "A"
+      ],
+      [
+       21,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "G"
+      ],
+      [
+       7,
+       "C",
+       "D"
+      ],
+      [
+       11,
+       "G",
+       "A"
+      ],
+      [
+       17,
+       "C",
+       "D"
+      ],
+      [
+       19,
+       "G/B",
+       "A/C♯"
+      ],
+      [
+       21,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       3,
+       "F",
+       "G"
+      ],
+      [
+       10,
+       "G",
+       "A"
+      ],
+      [
+       13,
+       "F",
+       "G"
+      ],
+      [
+       14,
+       "C",
+       "D"
+      ],
+      [
+       16,
+       "G/B",
+       "A/C♯"
+      ],
+      [
+       21,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "G"
+      ],
+      [
+       5,
+       "G",
+       "A"
+      ],
+      [
+       13,
+       "Am",
+       "Bm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Kwa wokovu wetu Aliteswa,",
+     "kama kondoo tulipotea,",
+     "kwa mapigo yake tumeponywa,",
+     "Ndiye sadaka yetu."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "C",
+       "D"
+      ],
+      [
+       8,
+       "F",
+       "G"
+      ],
+      [
+       16,
+       "G",
+       "A"
+      ],
+      [
+       21,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       2,
+       "F",
+       "G"
+      ],
+      [
+       5,
+       "C",
+       "D"
+      ],
+      [
+       7,
+       "G",
+       "A"
+      ],
+      [
+       14,
+       "C",
+       "D"
+      ],
+      [
+       16,
+       "G/B",
+       "A/C♯"
+      ],
+      [
+       20,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "G"
+      ],
+      [
+       11,
+       "G",
+       "A"
+      ],
+      [
+       13,
+       "F",
+       "G"
+      ],
+      [
+       16,
+       "C",
+       "D"
+      ],
+      [
+       18,
+       "G/B",
+       "A/C♯"
+      ],
+      [
+       22,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "G"
+      ],
+      [
+       8,
+       "G",
+       "A"
+      ],
+      [
+       15,
+       "Am",
+       "Bm"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 176,
+  "title": "Mungu Aliupenda Ulimwengu",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   3,
+   3
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Mungu aliupenda ulimwengu, akamtoa Mwanae,",
+     "ili wote wamwaminio wawe na uzima wa milele.",
+     "Mungu aliupenda ulimwengu, akamtoa Mwanae."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "A",
+       "C"
+      ],
+      [
+       16,
+       "D",
+       "F"
+      ],
+      [
+       22,
+       "A",
+       "C"
+      ],
+      [
+       27,
+       "D",
+       "F"
+      ],
+      [
+       30,
+       "A",
+       "C"
+      ],
+      [
+       35,
+       "E",
+       "G"
+      ],
+      [
+       40,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "A",
+       "C"
+      ],
+      [
+       4,
+       "D",
+       "F"
+      ],
+      [
+       11,
+       "A",
+       "C"
+      ],
+      [
+       18,
+       "E",
+       "G"
+      ],
+      [
+       20,
+       "A",
+       "C"
+      ],
+      [
+       25,
+       "D",
+       "F"
+      ],
+      [
+       31,
+       "A",
+       "C"
+      ],
+      [
+       41,
+       "E",
+       "G"
+      ]
+     ],
+     [
+      [
+       0,
+       "A",
+       "C"
+      ],
+      [
+       16,
+       "D",
+       "F"
+      ],
+      [
+       22,
+       "A",
+       "C"
+      ],
+      [
+       27,
+       "D",
+       "F"
+      ],
+      [
+       30,
+       "A",
+       "C"
+      ],
+      [
+       35,
+       "E",
+       "G"
+      ],
+      [
+       40,
+       "A",
+       "C"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 178,
+  "title": "Waweza Kuhamisha Milima",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 3,
+  "chord_stats": [
+   29,
+   29
+  ],
+  "sections": [
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Waweza kuhamisha milima.",
+     "Yote yawezekana uwapo nami.",
+     "Kutembea majini, kupaa juu;",
+     "kuishi au kufa, Wanitunza."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       11,
+       "G",
+       "B♭"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       16,
+       "A",
+       "C"
+      ]
+     ],
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       17,
+       "G",
+       "B♭"
+      ],
+      [
+       21,
+       "Gm/E",
+       "B♭m/G"
+      ]
+     ],
+     [
+      [
+       10,
+       "D/A",
+       "F/C"
+      ],
+      [
+       16,
+       "G/A",
+       "B♭/C"
+      ],
+      [
+       22,
+       "D",
+       "F"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Neno la Mungu lina nguvu tangu mwanzo.",
+     "Neno la Mungu lina nguvu daima.",
+     "Kuumba kitu bila kitu, ni Uumbaji!",
+     "Aweza umba upya moyoni."
+    ],
+    "chords": [
+     [
+      [
+       8,
+       "G",
+       "B♭"
+      ],
+      [
+       19,
+       "A",
+       "C"
+      ],
+      [
+       31,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       8,
+       "G",
+       "B♭"
+      ],
+      [
+       19,
+       "Em",
+       "Gm"
+      ],
+      [
+       25,
+       "A",
+       "C"
+      ],
+      [
+       28,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       9,
+       "Em",
+       "Gm"
+      ],
+      [
+       17,
+       "A",
+       "C"
+      ],
+      [
+       27,
+       "D",
+       "F"
+      ],
+      [
+       31,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       3,
+       "G",
+       "B♭"
+      ],
+      [
+       11,
+       "A",
+       "C"
+      ],
+      [
+       20,
+       "Bm",
+       "Bm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "",
+    "lines": [
+     "Hunena amani kwa hofu zangu.",
+     "Hunena uzima nikichoka.",
+     "Hunena nguvu kwa mikono yangu,",
+     "hunena neema kuniponya."
+    ],
+    "chords": [
+     [
+      [
+       22,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       4,
+       "G",
+       "B♭"
+      ],
+      [
+       10,
+       "A",
+       "C"
+      ],
+      [
+       20,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       4,
+       "G",
+       "B♭"
+      ],
+      [
+       13,
+       "A",
+       "C"
+      ],
+      [
+       19,
+       "F♯m",
+       "Am"
+      ],
+      [
+       24,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       0,
+       "G",
+       "B♭"
+      ],
+      [
+       10,
+       "A",
+       "C"
+      ],
+      [
+       19,
+       "Bm",
+       "Dm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Mikono yake huniandaa kwa vita.",
+     "Sauti yake yatuliza dhoruba.",
+     "Hujitoa kama mbadala kwangu,",
+     "dhambi haitatawala juu yangu!"
+    ],
+    "chords": [
+     [
+      [
+       7,
+       "G",
+       "B♭"
+      ],
+      [
+       16,
+       "A",
+       "C"
+      ],
+      [
+       26,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       8,
+       "G",
+       "B♭"
+      ],
+      [
+       15,
+       "Em",
+       "Gm"
+      ],
+      [
+       20,
+       "A",
+       "C"
+      ],
+      [
+       25,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       6,
+       "Em",
+       "Gm"
+      ],
+      [
+       13,
+       "A",
+       "C"
+      ],
+      [
+       21,
+       "D",
+       "F"
+      ],
+      [
+       24,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       7,
+       "G",
+       "B♭"
+      ],
+      [
+       14,
+       "A",
+       "C"
+      ],
+      [
+       25,
+       "Bm",
+       "Bm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Waweza kuhamisha milima. …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       11,
+       "G",
+       "B♭"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Mikate mitano na samaki wawili,",
+     "vyafaa nini kwa kundi kubwa hivi?",
+     "Mafuta kidogo tu ya kulipa deni.",
+     "Peke yangu nitafanya nini?"
+    ],
+    "chords": [
+     [
+      [
+       7,
+       "G",
+       "B♭"
+      ],
+      [
+       17,
+       "A",
+       "C"
+      ],
+      [
+       26,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       9,
+       "G",
+       "B♭"
+      ],
+      [
+       18,
+       "Em",
+       "Gm"
+      ],
+      [
+       24,
+       "A",
+       "C"
+      ],
+      [
+       30,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       7,
+       "Em",
+       "Gm"
+      ],
+      [
+       14,
+       "A",
+       "C"
+      ],
+      [
+       24,
+       "D",
+       "F"
+      ],
+      [
+       29,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       5,
+       "G",
+       "B♭"
+      ],
+      [
+       13,
+       "A",
+       "C"
+      ],
+      [
+       23,
+       "Bm",
+       "Bm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "4",
+    "lines": [
+     "Kwa mikate Anaweza kulisha wengi,",
+     "kwa kidogo malaika huimba!",
+     "Kwa mafuta aweza jaza vyombo vyako.",
+     "Kwa \"mmoja\" Aweza fanya mengi."
+    ],
+    "chords": [
+     [
+      [
+       8,
+       "G",
+       "B♭"
+      ],
+      [
+       16,
+       "A",
+       "C"
+      ],
+      [
+       27,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       8,
+       "G",
+       "B♭"
+      ],
+      [
+       15,
+       "Em",
+       "Gm"
+      ],
+      [
+       19,
+       "A",
+       "C"
+      ],
+      [
+       22,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       8,
+       "Em",
+       "Gm"
+      ],
+      [
+       14,
+       "A",
+       "C"
+      ],
+      [
+       25,
+       "D",
+       "F"
+      ],
+      [
+       32,
+       "Bm",
+       "Dm"
+      ]
+     ],
+     [
+      [
+       8,
+       "G",
+       "B♭"
+      ],
+      [
+       15,
+       "A",
+       "C"
+      ],
+      [
+       26,
+       "Bm",
+       "Bm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Waweza kuhamisha milima. …"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "D",
+       "F"
+      ],
+      [
+       11,
+       "G",
+       "B♭"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "",
+    "lines": [
+     "… kuishi au kufa, Wanitunza,",
+     "kuishi au kufa, Wanitunza,",
+     "kuishi au kufa, Wanitunza."
+    ],
+    "chords": [
+     [
+      [
+       12,
+       "D/A",
+       "F/C"
+      ],
+      [
+       18,
+       "G/A",
+       "B♭/C"
+      ],
+      [
+       24,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       10,
+       "D/A",
+       "F/C"
+      ],
+      [
+       16,
+       "G/A",
+       "B♭/C"
+      ],
+      [
+       22,
+       "D",
+       "F"
+      ]
+     ],
+     [
+      [
+       10,
+       "D/A",
+       "F/C"
+      ],
+      [
+       16,
+       "G/A",
+       "B♭/C"
+      ],
+      [
+       22,
+       "D",
+       "F"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "num": 179,
+  "title": "Kamwe Usisahau",
+  "subtitle": null,
+  "notes": [],
+  "credit": "score PDF",
+  "uncertain": [],
+  "capo": 2,
+  "chord_stats": [
+   35,
+   35
+  ],
+  "sections": [
+   {
+    "type": "verse",
+    "label": "1",
+    "lines": [
+     "Ndugu zake walimuuza,",
+     "Je, ni janga au ni mbaraka?",
+     "Kwanini familia ilishangaa?",
+     "Badala ya chuki upendo alijaa.",
+     "Usisahau,",
+     "Oh, tusisahau."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "Bm"
+      ],
+      [
+       11,
+       "B♭",
+       "C"
+      ]
+     ],
+     [
+      [
+       4,
+       "Am",
+       "Bm"
+      ],
+      [
+       16,
+       "Gm",
+       "Am"
+      ]
+     ],
+     [
+      [
+       3,
+       "Dm7",
+       "Em7"
+      ],
+      [
+       14,
+       "Am7",
+       "Bm7"
+      ]
+     ],
+     [
+      [
+       0,
+       "B♭maj7",
+       "Cmaj7"
+      ],
+      [
+       17,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       7,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "G"
+      ],
+      [
+       12,
+       "E",
+       "F♯"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Hakuna sababu kujificha.",
+     "Hakuna kujitenga na kupambana.",
+     "Tukikumbuka Mungu alivyotuongoza,",
+     "oh tukumbuke jinsi alivyotuongoza."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "Em",
+       "F♯m"
+      ],
+      [
+       20,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       4,
+       "Am",
+       "Bm"
+      ],
+      [
+       22,
+       "Em",
+       "F♯m"
+      ]
+     ],
+     [
+      [
+       6,
+       "C",
+       "D"
+      ],
+      [
+       30,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       7,
+       "F",
+       "G"
+      ],
+      [
+       22,
+       "Dm",
+       "Em"
+      ],
+      [
+       31,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "2",
+    "lines": [
+     "Miaka mingi tumezunguka.",
+     "Je, ni vyema au twakata tamaa?",
+     "Bidii na imani: je vimekua?",
+     "Au kila siku vyazidi kufifia?",
+     "Usisahau,",
+     "Oh, tusisahau."
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "Bm"
+      ],
+      [
+       12,
+       "B♭",
+       "C"
+      ]
+     ],
+     [
+      [
+       4,
+       "Am",
+       "Bm"
+      ],
+      [
+       16,
+       "Gm",
+       "Am"
+      ]
+     ],
+     [
+      [
+       2,
+       "Dm7",
+       "Em7"
+      ],
+      [
+       16,
+       "Am7",
+       "Bm7"
+      ]
+     ],
+     [
+      [
+       0,
+       "B♭maj7",
+       "Cmaj7"
+      ],
+      [
+       18,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       7,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "G"
+      ],
+      [
+       12,
+       "E",
+       "F♯"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Hakuna sababu kujificha.",
+     "Hakuna kujitenga na kupambana.",
+     "Tukikumbuka Mungu alivyotuongoza,",
+     "oh tukumbuke jinsi alivyotuongoza.",
+     "Usisahau, usisahau.",
+     "Tusisahau, tusisahau.",
+     "Usisahau, usisahau.",
+     "Tusisahau, tusisahau."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "Em",
+       "F♯m"
+      ],
+      [
+       20,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       4,
+       "Am",
+       "Bm"
+      ],
+      [
+       22,
+       "Em",
+       "F♯m"
+      ]
+     ],
+     [
+      [
+       6,
+       "C",
+       "D"
+      ],
+      [
+       30,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       7,
+       "F",
+       "G"
+      ],
+      [
+       22,
+       "Dm",
+       "Em"
+      ],
+      [
+       31,
+       "C",
+       "D"
+      ]
+     ],
+     [
+      [
+       10,
+       "Fmaj7",
+       "Gmaj7"
+      ],
+      [
+       17,
+       "Dm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "G"
+      ],
+      [
+       8,
+       "E",
+       "F♯"
+      ],
+      [
+       19,
+       "Am",
+       "Bm"
+      ]
+     ],
+     [
+      [
+       10,
+       "Fmaj7",
+       "Gmaj7"
+      ],
+      [
+       17,
+       "Dm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       0,
+       "F",
+       "G"
+      ],
+      [
+       8,
+       "E",
+       "F♯"
+      ],
+      [
+       19,
+       "Am",
+       "Bm"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "3",
+    "lines": [
+     "Yona na mji waokoka.",
+     "Twafurahi au twakasirika?",
+     "Kimtazamo nini twaona?",
+     "\"Hatutafanya tena\" au twakua?"
+    ],
+    "chords": [
+     [
+      [
+       0,
+       "Am",
+       "Bm"
+      ],
+      [
+       9,
+       "B♭",
+       "C"
+      ]
+     ],
+     [
+      [
+       3,
+       "Am",
+       "Bm"
+      ],
+      [
+       13,
+       "Gm",
+       "Am"
+      ]
+     ],
+     [
+      [
+       2,
+       "Dm7",
+       "Em7"
+      ],
+      [
+       10,
+       "Am7",
+       "Bm7"
+      ]
+     ],
+     [
+      [
+       1,
+       "B♭maj7",
+       "Cmaj7"
+      ],
+      [
+       15,
+       "C",
+       "D"
+      ],
+      [
+       20,
+       "Bm7",
+       "C♯m7"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "verse",
+    "label": "",
+    "lines": [
+     "Tukimwona Kristo kwenye yote,",
+     "akijifunua ndani ya wote,",
+     "kuona mbingu ikiokoa,",
+     "haya nd'o maono ninayotaka.",
+     "Kwahiyo nisisahau,",
+     "Oh, tusisahau."
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "Dm",
+       "Em"
+      ]
+     ],
+     [
+      [
+       3,
+       "B♭",
+       "C"
+      ]
+     ],
+     [
+      [
+       3,
+       "Bm",
+       "Am"
+      ]
+     ],
+     [
+      [
+       5,
+       "A",
+       "B"
+      ]
+     ],
+     [
+      [
+       5,
+       "Gsus2",
+       "A(sus2)"
+      ]
+     ],
+     [
+      [
+       4,
+       "F",
+       "G"
+      ],
+      [
+       12,
+       "E",
+       "F♯"
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "chorus",
+    "label": "Kiitikio",
+    "lines": [
+     "Hakuna sababu kujificha …"
+    ],
+    "chords": [
+     [
+      [
+       4,
+       "Em",
+       "F♯m"
+      ],
+      [
+       20,
+       "C",
+       "D"
+      ]
+     ]
+    ]
+   }
+  ]
  }
 ]

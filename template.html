@@ -3,23 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nyimbo za Tumaini na Imani</title>
-<meta name="description" content="Nyimbo za Tumaini na Imani - maneno na chords za gitaa">
-<meta name="theme-color" content="#8a1c1c">
+<title>Nyimbo za Imani na Tumaini</title>
+<meta name="description" content="Nyimbo za Imani na Tumaini - maneno na chords za gitaa">
+<meta name="theme-color" content="#6b6258">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nyimbo">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
-:root{--bg:#faf8f5;--card:#fff;--ink:#1d1b19;--mute:#6b645d;--line:#e6e0d8;--acc:#8a1c1c;--accsoft:#f6e7e5;--chord:#1b4f9c;--capo:#b5530a;--fs:19px}
-:root[data-theme=dark]{--bg:#15130f;--card:#1e1b17;--ink:#ece6dd;--mute:#a39b90;--line:#332e27;--acc:#e0877f;--accsoft:#2d1f1d;--chord:#7fb2ff;--capo:#f0a35e}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15130f;--card:#1e1b17;--ink:#ece6dd;--mute:#a39b90;--line:#332e27;--acc:#e0877f;--accsoft:#2d1f1d;--chord:#7fb2ff;--capo:#f0a35e}}
+:root{--bg:#f6f3ec;--card:#fffdf8;--ink:#26221d;--mute:#756d62;--line:#e4ddcd;--acc:#6b6258;--accsoft:#eee8dc;--chord:#1d5f8f;--chorus:#6b4430;--capo:#8b7355;--fs:19px}
+:root[data-theme=dark]{--bg:#1c1a17;--card:#26231f;--ink:#efe9dd;--mute:#aaa092;--line:#3a352e;--acc:#d8ad9d;--accsoft:#332d27;--chord:#8fc8f0;--chorus:#e6c3a2;--capo:#b79b81}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1c1a17;--card:#26231f;--ink:#efe9dd;--mute:#aaa092;--line:#3a352e;--acc:#d8ad9d;--accsoft:#332d27;--chord:#8fc8f0;--chorus:#e6c3a2;--capo:#b79b81}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 button,input{font:inherit;color:inherit}
-header{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:10;background:linear-gradient(rgba(70,64,54,.50),rgba(70,64,54,.50)),#6b6258 url(cover-eagle.jpg) center 42%/min(100%,760px) auto no-repeat;border-bottom:1px solid var(--line);color:#fff}
+header .chip{background:rgba(70,64,54,.50);border-color:rgba(255,255,255,.55);color:#fff;backdrop-filter:blur(2px)}
+header .chip[aria-pressed=true],header .chip.on{background:#f3ecdc;border-color:#f3ecdc;color:#3a342a;font-weight:700}
+header .sel.on{background:#f3ecdc;border-color:#f3ecdc;color:#3a342a}
+header .sel select option{color:#000;background:#fff}
 .bar{max-width:760px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.brand{font:700 1.05rem Georgia,"Times New Roman",serif;color:var(--acc);flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.back{border:0;background:none;color:var(--acc);font-size:1.5rem;line-height:1;padding:2px 8px 2px 0;cursor:pointer;display:none}
+.brand{font:700 1.05rem Georgia,"Times New Roman",serif;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7);flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.back{border:0;background:none;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7);font-size:1.5rem;line-height:1;padding:2px 8px 2px 0;cursor:pointer;display:none}
 .tools{max-width:760px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.9rem;white-space:nowrap}
 .chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
@@ -41,13 +50,15 @@ article h1{font:700 1.7rem/1.25 Georgia,"Times New Roman",serif;margin:6px 0 2px
 article h1 .n{color:var(--acc);margin-right:.35em}
 .sub{color:var(--mute);font-style:italic;margin:0 0 6px}
 .badge{display:inline-block;background:var(--capo);color:#fff;border-radius:6px;padding:2px 10px;font-weight:700;font-size:.85rem;margin:6px 0}
-.sec{margin:18px 0;display:flex;gap:12px}
+.blk{margin:calc(var(--fs)*.85) 0 0;display:flex;gap:12px}
+.blk.cont{margin-top:0}
+.nonum .lab{display:none}
+.nonum .clab{margin-left:0}
 .lab{font:700 1.05rem Georgia,serif;color:var(--acc);min-width:1.7em;flex:none}
 .body{flex:1;min-width:0;font:var(--fs)/1.55 Georgia,"Times New Roman",serif}
-.sec.chorus .body{font-style:italic;border-left:3px solid var(--acc);padding-left:14px}
-.sec.chorus .lab,.sec.other .lab{font-size:.85rem;font-style:italic;min-width:0}
-.sec.chorus,.sec.other{display:block}
-.sec.chorus .lab,.sec.other .lab{display:block;margin-bottom:4px}
+.blk.c .body{font-style:italic;color:var(--chorus);border-left:3px solid var(--chorus);padding-left:14px}
+.clab{font:italic 700 .9rem Georgia,serif;color:var(--chorus);margin:calc(var(--fs)*.85) 0 0 calc(1.7em + 12px)}
+.clab+.blk{margin-top:4px}
 .ln{margin:0}
 .ln.ch{display:flex;flex-wrap:wrap;align-items:flex-end;margin-top:.15em}
 .w{display:flex;align-items:flex-end}
@@ -58,22 +69,46 @@ article h1 .n{color:var(--acc);margin-right:.35em}
 .nav button{flex:1;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px;cursor:pointer;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .nav button:disabled{opacity:.35;cursor:default}
 .hint{color:var(--mute);font-size:.82rem;margin:4px 0 0}
+#iosSheet{position:fixed;inset:0;z-index:50;background:rgba(30,26,20,.55);display:flex;align-items:flex-end;justify-content:center}
+#iosSheet[hidden]{display:none}
+#iosSheet .box{background:var(--card);color:var(--ink);width:100%;max-width:520px;border-radius:18px 18px 0 0;padding:20px 20px calc(22px + env(safe-area-inset-bottom));box-shadow:0 -6px 30px rgba(0,0,0,.25)}
+#iosSheet h3{margin:0 0 4px;font:700 1.2rem Georgia,serif}
+#iosSheet .why{color:var(--mute);font-size:.85rem;margin:0 0 14px}
+#iosSheet ol{list-style:none;margin:0;padding:0}
+#iosSheet li{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:1rem}
+#iosSheet .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+#iosSheet .ic{flex:none;width:30px;height:30px;color:#0a84ff}
+#iosSheet b{white-space:nowrap}
+#iosSheet .ok{margin-top:14px;width:100%;border:0;border-radius:12px;padding:13px;background:var(--acc);color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
+#iosSheet .warn{background:var(--accsoft);border-radius:10px;padding:10px 12px;font-size:.92rem;margin:0 0 12px}
 @media print{header,.nav,.hint{display:none}body{background:#fff}}
 </style>
 </head>
 <body>
 <header>
- <div class="bar"><button class="back" id="back" aria-label="Rudi kwenye orodha">&#8592;</button><div class="brand" id="brand">Nyimbo za Tumaini na Imani</div>
+ <div class="bar"><button class="back" id="back" aria-label="Rudi kwenye orodha">&#8592;</button><div class="brand" id="brand">Nyimbo za Imani na Tumaini</div>
   <button class="chip" id="themeBtn" aria-label="Badilisha rangi">&#9680;</button></div>
  <div class="tools">
   <button class="chip" id="chordBtn" aria-pressed="false">Chords</button>
   <label class="chip sel dis" id="capoWrap">Capo <select id="capoSel" aria-label="Chagua nafasi ya capo" disabled></select></label>
+  <button class="chip" id="installBtn" hidden style="background:#f3ecdc;border-color:#f3ecdc;color:#3a342a;font-weight:700">&#11015; Install app</button>
   <span class="sp"></span>
   <button class="chip" id="smaller" aria-label="Punguza herufi">A-</button>
   <button class="chip" id="bigger" aria-label="Ongeza herufi">A+</button>
  </div>
 </header>
 <main id="app"></main>
+<div id="iosSheet" hidden role="dialog" aria-modal="true" aria-labelledby="iosT"><div class="box">
+ <h3 id="iosT">Weka app kwenye iPhone</h3>
+ <p class="why">Apple hairuhusu kuweka app kwa kubonyeza mara moja. Fuata hatua hizi 3 (sekunde 10):</p>
+ <p class="warn" id="iosWarn" hidden>Kwanza fungua link hii kwenye <b>Safari</b>: bonyeza vitone vitatu au alama ya dira, kisha chagua "Open in Safari" / "Fungua kwenye Safari".</p>
+ <ol>
+  <li><span class="n">1</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg><span>Bonyeza kitufe cha <b>Share</b> chini ya skrini. Kama hukioni, bonyeza alama ya <b>&#8801;</b> au <svg class="ic" style="width:22px;height:22px;vertical-align:middle;display:inline" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg> kwenye upau wa link, kisha <b>Share</b>.</span></li>
+  <li><span class="n">2</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg><span>Shuka chini, chagua <b>Add to Home Screen</b> (Ongeza kwenye Skrini ya Mwanzo).</span></li>
+  <li><span class="n">3</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Bonyeza <b>Add</b> juu kulia. App ya Nyimbo itaonekana kwenye skrini yako.</span></li>
+ </ol>
+ <button class="ok" id="iosOk">Sawa, nimeelewa</button>
+</div></div>
 <script>
 var SONGS = /*__DATA__*/[];
 (function(){
@@ -82,7 +117,7 @@ var SONGS = /*__DATA__*/[];
  var S={chords:store.get('chords',false),capo:0,fs:store.get('fs',19),theme:store.get('theme',null),q:''};
  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
  function norm(t){return String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim()}
- SONGS.forEach(function(s){s._k=norm(s.n+' '+s.t+' '+s.sec.map(function(x){return x.ln.join(' ')}).join(' '))});
+ SONGS.forEach(function(s){s._k=norm(s.n+' '+s.t+' '+s.b.map(function(x){return x.ln.join(' ')}).join(' '))});
  var SH=['C','C\u266f','D','D\u266f','E','F','F\u266f','G','G\u266f','A','A\u266f','B'],FL=['C','D\u266d','D','E\u266d','E','F','G\u266d','G','A\u266d','A','B\u266d','B'],IX={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
  function trChord(str,n,flat){
   if(!n||!str)return str;
@@ -91,7 +126,7 @@ var SONGS = /*__DATA__*/[];
  var opts='';for(var o=0;o<=9;o++)opts+='<option value="'+o+'">'+(o===0?'0 (bila capo)':o)+'</option>';
  $('capoSel').innerHTML=opts;
  var cap=parseInt(S.capo,10);S.capo=(cap>=0&&cap<=9)?cap:0;
- SONGS.forEach(function(s){s._flat=s.sec.some(function(x){return (x.ch||[]).some(function(l){return l.some(function(c){return c[1]&&c[1].indexOf('\u266d')>-1})})})});
+ SONGS.forEach(function(s){s._flat=s.b.some(function(x){return (x.ch||[]).some(function(l){return l.some(function(c){return c[1]&&c[1].indexOf('\u266d')>-1})})})});
  function applyTheme(){if(S.theme)document.documentElement.setAttribute('data-theme',S.theme);else document.documentElement.removeAttribute('data-theme')}
  function applyFs(){document.documentElement.style.setProperty('--fs',S.fs+'px')}
  function syncBtns(){
@@ -126,11 +161,19 @@ var SONGS = /*__DATA__*/[];
   endWord();
   return '<p class="ln ch">'+html+'</p>';
  }
- function secHTML(sec,song){
-  var lines=sec.ln.map(function(t,i){return lineHTML(t,sec.ch&&sec.ch[i],song._flat)}).join('');
-  if(sec.k==='v')return '<div class="sec verse"><div class="lab">'+esc(sec.l)+'.</div><div class="body">'+lines+'</div></div>';
-  var lab=sec.l?'<div class="lab">'+esc(sec.l)+':</div>':'';
-  return '<div class="sec '+(sec.k==='c'?'chorus':'other')+'">'+lab+'<div class="body">'+lines+'</div></div>';
+ /* one paragraph of the Word file: verse (v), chorus (c), chorus label (l) or note (n) */
+ /* one paragraph of the Word file: verse (v), chorus (c), chorus label (l) or note (n).
+    Songs without any "Kiitikio" label are shown as plain text (no italics, no side bar). */
+ function kindOf(b,song){return (b.k==='c'&&!song._hasLab)?'v':b.k}
+ function blkHTML(b,i,song){
+  if(b.k==='n')return '<p class="note">'+esc(b.ln.join(' '))+'</p>';
+  if(b.k==='l')return '<div class="clab">'+esc(b.ln.join(' '))+'</div>';
+  var k=kindOf(b,song),cont=false;
+  if(!b.num)for(var j=i-1;j>=0;j--){var p=song.b[j];if(kindOf(p,song)!==k)break;if(p.num){cont=true;break}}   /* rest of a numbered verse */
+  var lines=b.ln.map(function(t,n){return lineHTML(t,b.ch&&b.ch[n],song._flat)}).join('');
+  var cls='blk '+k+(cont?' cont':'')+(b.rep?' rep':'');
+  var pad=b.ind&&song._hasNum?' style="padding-left:'+(b.ind*1.4)+'em"':'';
+  return '<div class="'+cls+'"'+(b.rep?' title="Rudia kiitikio"':'')+'><div class="lab">'+(b.num?esc(b.num)+'.':'')+'</div><div class="body"'+pad+'>'+lines+'</div></div>';
  }
  function route(){var m=location.hash.match(/^#\/(\d+)$/);return m?parseInt(m[1],10):null}
  function show(){
@@ -138,18 +181,17 @@ var SONGS = /*__DATA__*/[];
   syncBtns();
   if(song){
    var idx=SONGS.indexOf(song),prev=SONGS[idx-1],next=SONGS[idx+1];
-   document.title=song.n+'. '+song.t+' - Nyimbo za Tumaini na Imani';
+   document.title=song.n+'. '+song.t+' - Nyimbo za Imani na Tumaini';
    $('back').style.display='block';$('brand').textContent=song.n+'. '+song.t;
-   var h='<article><h1><span class="n">'+song.n+'.</span>'+esc(song.t)+'</h1>';
+   song._hasLab=song.b.some(function(x){return x.k==='l'});song._hasNum=song.b.some(function(x){return !!x.num});
+   var h='<article'+(song._hasNum?'':' class="nonum"')+'><h1><span class="n">'+song.n+'.</span>'+esc(song.t)+'</h1>';
    if(song.st)h+='<p class="sub">'+esc(song.st)+'</p>';
    if(S.chords){
     if(S.capo>0)h+='<span class="badge">Capo '+S.capo+'</span><p class="hint">Chords zinaonyesha umbo la kupiga ukiweka capo kwenye fret ya '+S.capo+'.</p>';
     else h+='<p class="hint">Chords za kawaida (bila capo). Chagua nafasi ya capo juu ili chords zibadilike.</p>';
     if(song.capo&&S.capo!==song.capo)h+='<p class="bk"><button id="bookCapo">Tumia capo ya kitabu (Capo '+song.capo+')</button></p>';
    }
-   h+=song.sec.map(function(x){return secHTML(x,song)}).join('');
-   (song.notes||[]).forEach(function(t){h+='<p class="note">'+esc(t)+'</p>'});
-   if(song.credit)h+='<p class="note">'+esc(song.credit)+'</p>';
+   h+=song.b.map(function(x,i){return blkHTML(x,i,song)}).join('');
    h+='<div class="nav"><button id="prev" '+(prev?'':'disabled')+'>&#8592; '+(prev?esc(prev.n+'. '+prev.t):'')+'</button><button id="next" '+(next?'':'disabled')+'>'+(next?esc(next.n+'. '+next.t):'')+' &#8594;</button></div></article>';
    app.innerHTML=h;
    var bc=$('bookCapo');if(bc)bc.onclick=function(){S.capo=song.capo;store.set('capo',S.capo);show()};
@@ -157,8 +199,8 @@ var SONGS = /*__DATA__*/[];
    if(next)$('next').onclick=function(){location.hash='#/'+next.n};
    window.scrollTo(0,0);
   }else{
-   document.title='Nyimbo za Tumaini na Imani';
-   $('back').style.display='none';$('brand').textContent='Nyimbo za Tumaini na Imani';
+   document.title='Nyimbo za Imani na Tumaini';
+   $('back').style.display='none';$('brand').textContent='Nyimbo za Imani na Tumaini';
    app.innerHTML='<input class="search" id="q" type="search" placeholder="Tafuta kwa namba, jina au maneno..." autocomplete="off" value="'+esc(S.q)+'"><div class="count" id="cnt"></div><ul class="list" id="lst"></ul>';
    var q=$('q');q.oninput=function(){S.q=q.value;renderList()};renderList();
   }
@@ -179,7 +221,18 @@ var SONGS = /*__DATA__*/[];
  $('themeBtn').onclick=function(){var dark=document.documentElement.getAttribute('data-theme')==='dark'||(!S.theme&&window.matchMedia('(prefers-color-scheme:dark)').matches);S.theme=dark?'light':'dark';store.set('theme',S.theme);applyTheme()};
  document.addEventListener('keydown',function(e){var n=route();if(!n||e.target.tagName==='INPUT')return;var i=SONGS.map(function(s){return s.n}).indexOf(n);
   if(e.key==='ArrowRight'&&SONGS[i+1])location.hash='#/'+SONGS[i+1].n;if(e.key==='ArrowLeft'&&SONGS[i-1])location.hash='#/'+SONGS[i-1].n;});
- window.addEventListener('hashchange',show);
+window.addEventListener('hashchange',show);
+ var dp=null,standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+ window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;if(!standalone)$('installBtn').hidden=false});
+ window.addEventListener('appinstalled',function(){dp=null;$('installBtn').hidden=true});
+ var isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ if(isIOS&&!standalone)$('installBtn').hidden=false;
+ $('iosOk').onclick=function(){$('iosSheet').hidden=true};
+ $('iosSheet').onclick=function(e){if(e.target===this)this.hidden=true};
+ $('installBtn').onclick=function(){
+  if(dp){dp.prompt();dp.userChoice.then(function(){dp=null;$('installBtn').hidden=true})}
+  else{var ua=navigator.userAgent;$('iosWarn').hidden=!/FBAN|FBAV|Instagram|Line\/|WhatsApp|GSA\//.test(ua);$('iosSheet').hidden=false}
+ };
  applyTheme();applyFs();show();
  if('serviceWorker' in navigator&&/^https?:/.test(location.protocol)){navigator.serviceWorker.register('sw.js').catch(function(){})}
 })();
