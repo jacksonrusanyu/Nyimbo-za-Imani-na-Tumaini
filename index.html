@@ -21,7 +21,8 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 button,input{font:inherit;color:inherit}
-header{position:sticky;top:0;z-index:10;background:linear-gradient(rgba(70,64,54,.50),rgba(70,64,54,.50)),#6b6258 url(cover-eagle.jpg) center 42%/min(100%,760px) auto no-repeat;border-bottom:1px solid var(--line);color:#fff}
+header{position:sticky;top:0;z-index:10;transition:transform .25s ease;will-change:transform;background:linear-gradient(rgba(70,64,54,.50),rgba(70,64,54,.50)),#6b6258 url(cover-eagle.jpg) center 42%/min(100%,760px) auto no-repeat;border-bottom:1px solid var(--line);color:#fff}
+header.hid{transform:translateY(-100%)}
 header .chip{background:rgba(70,64,54,.50);border-color:rgba(255,255,255,.55);color:#fff;backdrop-filter:blur(2px)}
 header .chip[aria-pressed=true],header .chip.on{background:#f3ecdc;border-color:#f3ecdc;color:#3a342a;font-weight:700}
 header .sel.on{background:#f3ecdc;border-color:#f3ecdc;color:#3a342a}
@@ -180,7 +181,15 @@ var SONGS = [{"n":1,"t":"Injili ni Uwezo","st":null,"b":[{"k":"v","ln":["Injili 
   return '<div class="'+cls+'"'+(b.rep?' title="Rudia kiitikio"':'')+'><div class="lab">'+(b.num?esc(b.num)+'.':'')+'</div><div class="body"'+pad+'>'+lines+'</div></div>';
  }
  function route(){var m=location.hash.match(/^#\/(\d+)$/);return m?parseInt(m[1],10):null}
- function show(){
+ (function(){ /* on a song page: hide the top bar while reading (scrolling down), bring it back when scrolling up */
+  var hd=document.querySelector('header'),last=window.pageYOffset||0;
+  function upd(){var y=window.pageYOffset||0,d=y-last;
+   if(route()===null||y<=hd.offsetHeight||hd.contains(document.activeElement)&&document.activeElement.tagName==='SELECT'){hd.classList.remove('hid');last=y;return}
+   if(d>8){hd.classList.add('hid');last=y}else if(d<-8){hd.classList.remove('hid');last=y}}
+  window.addEventListener('scroll',upd,{passive:true});
+  window.addEventListener('hashchange',function(){hd.classList.remove('hid');last=window.pageYOffset||0});
+ })();
+function show(){
   var n=route(),song=n&&SONGS.filter(function(s){return s.n===n})[0];
   syncBtns();
   if(song){
