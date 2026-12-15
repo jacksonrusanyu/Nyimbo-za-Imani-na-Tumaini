@@ -2111,7 +2111,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/97%20The%20Promises%20Hold%20PB.mp3",
+   "e": 97,
+   "t": "The Promises Hold"
+  }
  },
  {
   "n": 8,
@@ -3471,7 +3476,12 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/160%20Not%20Alone%20PB.mp3",
+   "e": 160,
+   "t": "Not Alone"
+  }
  },
  {
   "n": 12,
@@ -4426,7 +4436,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/144%20Master%20Plan%20PB.mp3",
+   "e": 144,
+   "t": "Master Plan"
+  }
  },
  {
   "n": 14,
@@ -6985,7 +7000,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/150%20Look%20Look%20to%20Jesus%20PB.mp3",
+   "e": 150,
+   "t": "Look, look to Jesus"
+  }
  },
  {
   "n": 23,
@@ -7850,7 +7870,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/109%20Everlasting%20God%20PB.mp3",
+   "e": 109,
+   "t": "Everlasting God"
+  }
  },
  {
   "n": 26,
@@ -11170,7 +11195,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/159%20Double%20Portion%20PB.mp3",
+   "e": 159,
+   "t": "Double Portion"
+  }
  },
  {
   "n": 36,
@@ -11690,7 +11720,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/155%20Come%20PB.mp3",
+   "e": 155,
+   "t": "Come!"
+  }
  },
  {
   "n": 37,
@@ -13827,7 +13862,12 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/167%20If%20I%20Could%20See%20PB.mp3",
+   "e": 167,
+   "t": "If I Could See"
+  }
  },
  {
   "n": 43,
@@ -14343,7 +14383,12 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/158%20I%20Can%20Do%20All%20Things%20PB.mp3",
+   "e": 158,
+   "t": "I Can Do All Things"
+  }
  },
  {
   "n": 45,
@@ -20860,7 +20905,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/108%20Faith%20PB.mp3",
+   "e": 108,
+   "t": "Faith"
+  }
  },
  {
   "n": 63,
@@ -21207,7 +21257,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/100%20Portray%20PB.mp3",
+   "e": 100,
+   "t": "Portray"
+  }
  },
  {
   "n": 64,
@@ -21569,7 +21624,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/171%20Our%20God%20Is%20Real%20PB.mp3",
+   "e": 171,
+   "t": "Our God is Real"
+  }
  },
  {
   "n": 65,
@@ -22353,7 +22413,12 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/164%20Write%20Your%20Law%20PB.mp3",
+   "e": 164,
+   "t": "Write Your Law on My Heart"
+  }
  },
  {
   "n": 67,
@@ -23081,7 +23146,12 @@
     ]
    }
   ],
-  "capo": 5
+  "capo": 5,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/170%20Come%20As%20You%20Are%20PB.mp3",
+   "e": 170,
+   "t": "Come As You Are"
+  }
  },
  {
   "n": 69,
@@ -24034,7 +24104,12 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/96%20Be%20You%20Therefore%20Perfect%20PB.mp3",
+   "e": 96,
+   "t": "Be You Therefore Perfect"
+  }
  },
  {
   "n": 71,
@@ -25036,7 +25111,12 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/140%20We%20Have%20a%20Father%20PB.mp3",
+   "e": 140,
+   "t": "We Have a Father"
+  }
  },
  {
   "n": 74,
@@ -26079,7 +26159,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/169%20Together%20PB.mp3",
+   "e": 169,
+   "t": "Together"
+  }
  },
  {
   "n": 77,
@@ -30197,7 +30282,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/168%20Born%20Again%20PB.mp3",
+   "e": 168,
+   "t": "Born Again"
+  }
  },
  {
   "n": 87,
@@ -32481,7 +32571,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/165%20Treasure%20PB.mp3",
+   "e": 165,
+   "t": "Treasure"
+  }
  },
  {
   "n": 93,
@@ -35184,7 +35279,12 @@
     ]
    }
   ],
-  "capo": 5
+  "capo": 5,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/82%20I%20Am%20PB.mp3",
+   "e": 82,
+   "t": "I Am"
+  }
  },
  {
   "n": 102,
@@ -36463,7 +36563,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/39%20Count%20Your%20Blessings%20PB.mp3",
+   "e": 39,
+   "t": "Count Your Blessings"
+  }
  },
  {
   "n": 107,
@@ -48710,7 +48815,12 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/156%20Love%20Holds%20PB.mp3",
+   "e": 156,
+   "t": "Love Holds"
+  }
  },
  {
   "n": 163,
@@ -51587,7 +51697,12 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/113%20Something%20Worth%20Giving%20PB.mp3",
+   "e": 113,
+   "t": "Something Worth Giving"
+  }
  },
  {
   "n": 170,
@@ -52175,7 +52290,12 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/10%20You%20Are%20His%20PB.mp3",
+   "e": 10,
+   "t": "You Are His"
+  }
  },
  {
   "n": 172,
@@ -54493,7 +54613,12 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/178%20You%20Can%20Move%20Mountains.mp3",
+   "e": 178,
+   "t": "You Can Move Mountains"
+  }
  },
  {
   "n": 179,
@@ -54950,6 +55075,11 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "au": {
+   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/179%20Never%20Forget.mp4",
+   "e": 179,
+   "t": "Never Forget"
+  }
  }
 ]

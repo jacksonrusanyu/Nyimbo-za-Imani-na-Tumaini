@@ -154,6 +154,12 @@ def main():
             chs = [place_chords(l, bl) for l in blk['ln']]
             total += len(blk['ln']); withc += sum(1 for c in chs if c)
             if any(chs): blk['ch'] = chs
+    # English recordings (audio.json: Swahili number -> English song mp3 from the English songbook site)
+    ap = os.path.join(HERE, 'audio.json')
+    au = {a['n']: a for a in json.load(open(ap, encoding='utf-8'))} if os.path.exists(ap) else {}
+    for s in songs:
+        a = au.get(s['n'])
+        if a: s['au'] = {'u': a['url'], 'e': a['en'], 't': a['title']}
     nums = [s['n'] for s in songs]
     dup = sorted(set(n for n in nums if nums.count(n) > 1))
     json.dump(songs, open(os.path.join(HERE, 'songs_web.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -162,6 +168,7 @@ def main():
     open(os.path.join(HERE, 'index.html'), 'w', encoding='utf-8').write(tpl.replace('/*__DATA__*/[]', data))
     print('index.html written:', len(songs), 'songs from', os.path.basename(DOCX))
     print('lyric lines with chords:', withc, 'of', total)
+    print('songs with English audio:', sum(1 for s in songs if s.get('au')))
     if dup: print('WARNING - song numbers used twice in the Word file:', dup)
     missing = [n for n in range(1, max(nums) + 1) if n not in nums]
     if missing: print('Note - numbers not found in the Word file:', missing)

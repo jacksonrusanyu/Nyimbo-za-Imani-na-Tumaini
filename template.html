@@ -64,6 +64,10 @@ article h1 .n{color:var(--acc);margin-right:.35em}
 .w{display:flex;align-items:flex-end}
 .sg{display:flex;flex-direction:column;white-space:pre}
 .c{font:700 .72em/1.3 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-style:normal;color:var(--chord);min-height:1.3em;padding-right:.4em}
+.aud{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.aud p{margin:0 0 6px;font-size:.9rem;color:var(--mute)}.aud b{color:inherit}
+.aud audio{width:100%;height:40px}
+.hp{margin-left:auto;font-size:.95rem;opacity:.75}
 .note{color:var(--mute);font-size:.9rem;font-style:italic;margin:6px 0}
 .nav{display:flex;justify-content:space-between;gap:10px;margin:28px 0 10px}
 .nav button{flex:1;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px;cursor:pointer;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -186,6 +190,7 @@ var SONGS = /*__DATA__*/[];
    song._hasLab=song.b.some(function(x){return x.k==='l'});song._hasNum=song.b.some(function(x){return !!x.num});
    var h='<article'+(song._hasNum?'':' class="nonum"')+'><h1><span class="n">'+song.n+'.</span>'+esc(song.t)+'</h1>';
    if(song.st)h+='<p class="sub">'+esc(song.st)+'</p>';
+   if(song.au)h+='<div class="aud"><p>&#127911; Sikiliza wimbo huu kwa Kiingereza: <b>'+esc(song.au.t)+'</b> (Na. '+song.au.e+'). Itakusaidia kujifunza mtiririko wa wimbo.</p><audio controls preload="none" src="'+esc(song.au.u)+'"></audio></div>';
    if(S.chords){
     if(S.capo>0)h+='<span class="badge">Capo '+S.capo+'</span><p class="hint">Chords zinaonyesha umbo la kupiga ukiweka capo kwenye fret ya '+S.capo+'.</p>';
     else h+='<p class="hint">Chords za kawaida (bila capo). Chagua nafasi ya capo juu ili chords zibadilike.</p>';
@@ -211,7 +216,7 @@ var SONGS = /*__DATA__*/[];
    items=SONGS.filter(function(s){return num!==null?String(s.n).indexOf(k)===0:s._k.indexOf(k)>-1});
    if(num!==null)items.sort(function(a,b){return (a.n===num?-1:0)-(b.n===num?-1:0)});}
   $('cnt').textContent=items.length+(items.length===1?' wimbo':' nyimbo');
-  $('lst').innerHTML=items.length?items.map(function(s){return '<li><a href="#/'+s.n+'"><span class="no">'+s.n+'</span><span class="tt">'+esc(s.t)+'</span></a></li>'}).join(''):'<li class="empty">Hakuna wimbo uliopatikana.</li>';
+  $('lst').innerHTML=items.length?items.map(function(s){return '<li><a href="#/'+s.n+'"><span class="no">'+s.n+'</span><span class="tt">'+esc(s.t)+'</span>'+(s.au?'<span class="hp" title="Ina sauti (Kiingereza)">&#127911;</span>':'')+'</a></li>'}).join(''):'<li class="empty">Hakuna wimbo uliopatikana.</li>';
  }
  $('back').onclick=function(){location.hash=''};
  $('chordBtn').onclick=function(){S.chords=!S.chords;store.set('chords',S.chords);show()};
