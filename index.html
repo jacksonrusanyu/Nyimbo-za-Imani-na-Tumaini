@@ -68,7 +68,10 @@ article h1 .n{color:var(--acc);margin-right:.35em}
 .aud{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .aud p{margin:0 0 6px;font-size:.9rem;color:var(--mute)}.aud b{color:inherit}
 .aud audio{width:100%;height:40px}
-.aud audio+p{margin-top:10px}
+.trk{display:flex;align-items:center;gap:10px}.trk+audio{margin:6px 0 2px}.aud audio+.trk{margin-top:10px}
+.trk p{margin:0}.trk.on .pl{display:none}
+.pl{flex:none;width:40px;height:40px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:1rem;cursor:pointer;padding:0 0 0 3px}
+.pl:disabled{opacity:.6;padding:0}
 .hp{margin-left:auto;font-size:.95rem;opacity:.75}
 .note{color:var(--mute);font-size:.9rem;font-style:italic;margin:6px 0}
 .nav{display:flex;justify-content:space-between;gap:10px;margin:28px 0 10px}
@@ -190,7 +193,24 @@ var SONGS = [{"n":1,"t":"Injili ni Uwezo","st":null,"b":[{"k":"v","ln":["Injili 
   window.addEventListener('scroll',upd,{passive:true});
   window.addEventListener('hashchange',function(){hd.classList.remove('hid');last=window.pageYOffset||0});
  })();
-function show(){
+/* Music: loaded by the app itself, kept on the phone (Cache) after the first play, played from memory.
+   Works the same on Android and iPhone, and offline after the first play. */
+ function audioBlob(u){
+  if(!('caches' in window))return fetch(u).then(function(r){if(!r.ok)throw 0;return r.blob()});
+  return caches.open('nyimbo-audio').then(function(c){return c.match(u).then(function(r){
+   if(r)return r.blob();
+   return fetch(u).then(function(f){if(!f.ok)throw 0;return f.blob()}).then(function(bl){   // play now, save in the background
+    c.put(u,new Response(bl,{headers:{'Content-Type':'audio/mpeg'}})).catch(function(){});return bl});
+  })});
+ }
+ function playTrack(){
+  var b=this,u=b.getAttribute('data-u'),a=b.parentNode.nextElementSibling;
+  function go(src){a.src=src;a.hidden=false;b.parentNode.classList.add('on');var p=a.play();if(p&&p.catch)p.catch(function(){})}
+  if(location.protocol==='file:')return go(u);
+  b.disabled=true;b.innerHTML='&#8230;';
+  audioBlob(u).then(function(bl){go(URL.createObjectURL(bl))}).catch(function(){b.disabled=false;b.innerHTML='&#9654;';alert('Muziki haukupatikana. Mara ya kwanza unahitaji intaneti.')});
+ }
+ function show(){
   var n=route(),song=n&&SONGS.filter(function(s){return s.n===n})[0];
   syncBtns();
   if(song){
@@ -200,7 +220,7 @@ function show(){
    song._hasLab=song.b.some(function(x){return x.k==='l'});song._hasNum=song.b.some(function(x){return !!x.num});
    var h='<article'+(song._hasNum?'':' class="nonum"')+'><h1><span class="n">'+song.n+'.</span>'+esc(song.t)+'</h1>';
    if(song.st)h+='<p class="sub">'+esc(song.st)+'</p>';
-   if(song.tr){h+='<div class="aud">';song.tr.forEach(function(x){h+='<p>'+(x.k==='sung'?'&#127908; <b>Wimbo ulioimbwa</b> — sikiliza.':'&#127911; <b>Muziki wa wimbo</b> — imba pamoja nao.')+'</p><audio controls preload="none" src="'+esc(x.u)+'"></audio>'});h+='</div>'}
+   if(song.tr){h+='<div class="aud">';song.tr.forEach(function(x){h+='<div class="trk"><button class="pl" type="button" data-u="'+esc(x.u)+'" aria-label="Anza">&#9654;</button><p>'+(x.k==='sung'?'&#127908; <b>Wimbo ulioimbwa</b> — sikiliza.':'&#127911; <b>Muziki wa wimbo</b> — imba pamoja nao.')+'</p></div><audio controls hidden></audio>'});h+='</div>'}
    if(S.chords){
     if(S.capo>0)h+='<span class="badge">Capo '+S.capo+'</span><p class="hint">Chords zinaonyesha umbo la kupiga ukiweka capo kwenye fret ya '+S.capo+'.</p>';
     else h+='<p class="hint">Chords za kawaida (bila capo). Chagua nafasi ya capo juu ili chords zibadilike.</p>';
@@ -209,6 +229,7 @@ function show(){
    h+=song.b.map(function(x,i){return blkHTML(x,i,song)}).join('');
    h+='<div class="nav"><button id="prev" '+(prev?'':'disabled')+'>&#8592; '+(prev?esc(prev.n+'. '+prev.t):'')+'</button><button id="next" '+(next?'':'disabled')+'>'+(next?esc(next.n+'. '+next.t):'')+' &#8594;</button></div></article>';
    app.innerHTML=h;
+    var pls=app.querySelectorAll('.pl');for(var pi=0;pi<pls.length;pi++)pls[pi].onclick=playTrack;
     var auds=app.querySelectorAll('audio');for(var ai=0;ai<auds.length;ai++)auds[ai].addEventListener('play',function(ev){for(var aj=0;aj<auds.length;aj++)if(auds[aj]!==ev.target)auds[aj].pause()});
    var bc=$('bookCapo');if(bc)bc.onclick=function(){S.capo=song.capo;store.set('capo',S.capo);show()};
    if(prev)$('prev').onclick=function(){location.hash='#/'+prev.n};
