@@ -68,6 +68,7 @@ article h1 .n{color:var(--acc);margin-right:.35em}
 .aud{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .aud p{margin:0 0 6px;font-size:.9rem;color:var(--mute)}.aud b{color:inherit}
 .aud audio{width:100%;height:40px}
+.aud audio+p{margin-top:10px}
 .hp{margin-left:auto;font-size:.95rem;opacity:.75}
 .note{color:var(--mute);font-size:.9rem;font-style:italic;margin:6px 0}
 .nav{display:flex;justify-content:space-between;gap:10px;margin:28px 0 10px}
@@ -199,7 +200,7 @@ function show(){
    song._hasLab=song.b.some(function(x){return x.k==='l'});song._hasNum=song.b.some(function(x){return !!x.num});
    var h='<article'+(song._hasNum?'':' class="nonum"')+'><h1><span class="n">'+song.n+'.</span>'+esc(song.t)+'</h1>';
    if(song.st)h+='<p class="sub">'+esc(song.st)+'</p>';
-   if(song.au)h+='<div class="aud"><p>&#127911; <b>Muziki wa wimbo</b> — imba pamoja nao.</p><audio controls preload="none" src="'+esc(song.au.u)+'"></audio></div>';
+   if(song.tr){h+='<div class="aud">';song.tr.forEach(function(x){h+='<p>'+(x.k==='sung'?'&#127908; <b>Wimbo ulioimbwa</b> — sikiliza.':'&#127911; <b>Muziki wa wimbo</b> — imba pamoja nao.')+'</p><audio controls preload="none" src="'+esc(x.u)+'"></audio>'});h+='</div>'}
    if(S.chords){
     if(S.capo>0)h+='<span class="badge">Capo '+S.capo+'</span><p class="hint">Chords zinaonyesha umbo la kupiga ukiweka capo kwenye fret ya '+S.capo+'.</p>';
     else h+='<p class="hint">Chords za kawaida (bila capo). Chagua nafasi ya capo juu ili chords zibadilike.</p>';
@@ -208,6 +209,7 @@ function show(){
    h+=song.b.map(function(x,i){return blkHTML(x,i,song)}).join('');
    h+='<div class="nav"><button id="prev" '+(prev?'':'disabled')+'>&#8592; '+(prev?esc(prev.n+'. '+prev.t):'')+'</button><button id="next" '+(next?'':'disabled')+'>'+(next?esc(next.n+'. '+next.t):'')+' &#8594;</button></div></article>';
    app.innerHTML=h;
+    var auds=app.querySelectorAll('audio');for(var ai=0;ai<auds.length;ai++)auds[ai].addEventListener('play',function(ev){for(var aj=0;aj<auds.length;aj++)if(auds[aj]!==ev.target)auds[aj].pause()});
    var bc=$('bookCapo');if(bc)bc.onclick=function(){S.capo=song.capo;store.set('capo',S.capo);show()};
    if(prev)$('prev').onclick=function(){location.hash='#/'+prev.n};
    if(next)$('next').onclick=function(){location.hash='#/'+next.n};
@@ -225,7 +227,7 @@ function show(){
    items=SONGS.filter(function(s){return num!==null?String(s.n).indexOf(k)===0:s._k.indexOf(k)>-1});
    if(num!==null)items.sort(function(a,b){return (a.n===num?-1:0)-(b.n===num?-1:0)});}
   $('cnt').textContent=items.length+(items.length===1?' wimbo':' nyimbo');
-  $('lst').innerHTML=items.length?items.map(function(s){return '<li><a href="#/'+s.n+'"><span class="no">'+s.n+'</span><span class="tt">'+esc(s.t)+'</span>'+(s.au?'<span class="hp" title="Ina muziki">&#127911;</span>':'')+'</a></li>'}).join(''):'<li class="empty">Hakuna wimbo uliopatikana.</li>';
+  $('lst').innerHTML=items.length?items.map(function(s){return '<li><a href="#/'+s.n+'"><span class="no">'+s.n+'</span><span class="tt">'+esc(s.t)+'</span>'+(s.tr?'<span class="hp" title="Ina muziki">'+(s.tr.some(function(x){return x.k==='sung'})?'&#127908;':'&#127911;')+'</span>':'')+'</a></li>'}).join(''):'<li class="empty">Hakuna wimbo uliopatikana.</li>';
  }
  $('back').onclick=function(){location.hash=''};
  $('chordBtn').onclick=function(){S.chords=!S.chords;store.set('chords',S.chords);show()};

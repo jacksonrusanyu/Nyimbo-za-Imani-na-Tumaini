@@ -1,0 +1,200 @@
+[
+ {
+  "n": 1,
+  "kind": "sung",
+  "file": "audio/1-sung.mp3",
+  "source": "Injili ni Uwezo.mp3"
+ },
+ {
+  "n": 4,
+  "kind": "sung",
+  "file": "audio/4-sung.mp3",
+  "source": "4. Aombaye Atapokea.mp3"
+ },
+ {
+  "n": 6,
+  "kind": "beat",
+  "file": "audio/6-beat.mp3",
+  "source": "66. Sala ya Asubuhi.mp3"
+ },
+ {
+  "n": 9,
+  "kind": "sung",
+  "file": "audio/9-sung.mp3",
+  "source": "9_Vilele_Walivyofika_Wakuu.mp3"
+ },
+ {
+  "n": 10,
+  "kind": "sung",
+  "file": "audio/10-sung.mp3",
+  "source": "Muda Unakwisha.mp3"
+ },
+ {
+  "n": 11,
+  "kind": "sung",
+  "file": "audio/11-sung.mp3",
+  "source": "11. Si Pekee .mp3"
+ },
+ {
+  "n": 14,
+  "kind": "sung",
+  "file": "audio/14-sung.mp3",
+  "source": "105. Ufanisi.mp3"
+ },
+ {
+  "n": 15,
+  "kind": "sung",
+  "file": "audio/15-sung.mp3",
+  "source": "126. Heri.mp3"
+ },
+ {
+  "n": 17,
+  "kind": "sung",
+  "file": "audio/17-sung.mp3",
+  "source": "Hakuna Kuchepushwa.mp3"
+ },
+ {
+  "n": 19,
+  "kind": "sung",
+  "file": "audio/19-sung.mp3",
+  "source": "Roho wa Kweli.mp3"
+ },
+ {
+  "n": 23,
+  "kind": "sung",
+  "file": "audio/23-sung.mp3",
+  "source": "Mkononi Mwako.mp3"
+ },
+ {
+  "n": 35,
+  "kind": "sung",
+  "file": "audio/35-sung.mp3",
+  "source": "Mara Mbili.mp3"
+ },
+ {
+  "n": 36,
+  "kind": "sung",
+  "file": "audio/36-sung.mp3",
+  "source": "Njoo!.mp3"
+ },
+ {
+  "n": 37,
+  "kind": "sung",
+  "file": "audio/37-sung.mp3",
+  "source": "37. Ushindi.mp3"
+ },
+ {
+  "n": 42,
+  "kind": "sung",
+  "file": "audio/42-sung.mp3",
+  "source": "Kama Ningeweza Kuona.mp3"
+ },
+ {
+  "n": 44,
+  "kind": "sung",
+  "file": "audio/44-sung.mp3",
+  "source": "Nayaweza Mambo Yote.mp3"
+ },
+ {
+  "n": 45,
+  "kind": "sung",
+  "file": "audio/45-sung.mp3",
+  "source": "Matokeo ya Haki.mp3"
+ },
+ {
+  "n": 50,
+  "kind": "sung",
+  "file": "audio/50-sung.mp3",
+  "source": "Washa Moyo Wangu.mp3"
+ },
+ {
+  "n": 55,
+  "kind": "beat",
+  "file": "audio/55-beat.mp3",
+  "source": "Nuru na Giza..mp3"
+ },
+ {
+  "n": 58,
+  "kind": "beat",
+  "file": "audio/58-beat.mp3",
+  "source": "Kumjua Mungu beat.mp3"
+ },
+ {
+  "n": 58,
+  "kind": "sung",
+  "file": "audio/58-sung.mp3",
+  "source": "Kumjua Mungu.mp3"
+ },
+ {
+  "n": 59,
+  "kind": "sung",
+  "file": "audio/59-sung.mp3",
+  "source": "Endelea Kuongoza.mp3"
+ },
+ {
+  "n": 60,
+  "kind": "sung",
+  "file": "audio/60-sung.mp3",
+  "source": "Ikiwa Watu Wangu..mp3"
+ },
+ {
+  "n": 61,
+  "kind": "beat",
+  "file": "audio/61-beat.mp3",
+  "source": "Ujasiri Beat.mp3"
+ },
+ {
+  "n": 61,
+  "kind": "sung",
+  "file": "audio/61-sung.mp3",
+  "source": "Ujasiri.mp3"
+ },
+ {
+  "n": 64,
+  "kind": "sung",
+  "file": "audio/64-sung.mp3",
+  "source": "Mungu Wetu ni Halisi!.mp3"
+ },
+ {
+  "n": 72,
+  "kind": "sung",
+  "file": "audio/72-sung.mp3",
+  "source": "Ukweli wa Mungu Hautashindwa Kamwe.mp3"
+ },
+ {
+  "n": 73,
+  "kind": "sung",
+  "file": "audio/73-sung.mp3",
+  "source": "73. Tuna Baba.mp3"
+ },
+ {
+  "n": 89,
+  "kind": "sung",
+  "file": "audio/89-sung.mp3",
+  "source": "89. Bwana Atatoa.mp3"
+ },
+ {
+  "n": 101,
+  "kind": "sung",
+  "file": "audio/101-sung.mp3",
+  "source": "101. Mimi Ndiye.mp3"
+ },
+ {
+  "n": 102,
+  "kind": "sung",
+  "file": "audio/102-sung.mp3",
+  "source": "102. Asante.mp3"
+ },
+ {
+  "n": 121,
+  "kind": "sung",
+  "file": "audio/121-sung.mp3",
+  "source": "121. Kama Paa Kwa Maji S.mp3"
+ },
+ {
+  "n": 123,
+  "kind": "sung",
+  "file": "audio/123-sung.mp3",
+  "source": "123. Kumfuata Kristo.mp3"
+ }
+]

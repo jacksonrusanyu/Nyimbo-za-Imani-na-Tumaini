@@ -385,7 +385,13 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/1-sung.mp3"
+   }
+  ]
  },
  {
   "n": 2,
@@ -1048,7 +1054,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/4-sung.mp3"
+   }
+  ]
  },
  {
   "n": 5,
@@ -1751,7 +1763,13 @@
     ]
    }
   ],
-  "capo": 5
+  "capo": 5,
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/6-beat.mp3"
+   }
+  ]
  },
  {
   "n": 7,
@@ -2112,11 +2130,12 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/97%20The%20Promises%20Hold%20PB.mp3",
-   "e": 97,
-   "t": "The Promises Hold"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/7-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 8,
@@ -2612,7 +2631,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/9-sung.mp3"
+   }
+  ]
  },
  {
   "n": 10,
@@ -2874,7 +2899,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/10-sung.mp3"
+   }
+  ]
  },
  {
   "n": 11,
@@ -3477,11 +3508,16 @@
    }
   ],
   "capo": 2,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/160%20Not%20Alone%20PB.mp3",
-   "e": 160,
-   "t": "Not Alone"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/11-beat-en.mp3"
+   },
+   {
+    "k": "sung",
+    "u": "audio/11-sung.mp3"
+   }
+  ]
  },
  {
   "n": 12,
@@ -4437,11 +4473,12 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/144%20Master%20Plan%20PB.mp3",
-   "e": 144,
-   "t": "Master Plan"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/13-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 14,
@@ -4713,7 +4750,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/14-sung.mp3"
+   }
+  ]
  },
  {
   "n": 15,
@@ -5044,7 +5087,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/15-sung.mp3"
+   }
+  ]
  },
  {
   "n": 16,
@@ -5360,7 +5409,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/17-sung.mp3"
+   }
+  ]
  },
  {
   "n": 18,
@@ -5721,7 +5776,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/19-sung.mp3"
+   }
+  ]
  },
  {
   "n": 20,
@@ -7001,11 +7062,12 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/150%20Look%20Look%20to%20Jesus%20PB.mp3",
-   "e": 150,
-   "t": "Look, look to Jesus"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/22-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 23,
@@ -7280,7 +7342,13 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/23-sung.mp3"
+   }
+  ]
  },
  {
   "n": 24,
@@ -7871,11 +7939,12 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/109%20Everlasting%20God%20PB.mp3",
-   "e": 109,
-   "t": "Everlasting God"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/25-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 26,
@@ -11196,11 +11265,16 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/159%20Double%20Portion%20PB.mp3",
-   "e": 159,
-   "t": "Double Portion"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/35-beat-en.mp3"
+   },
+   {
+    "k": "sung",
+    "u": "audio/35-sung.mp3"
+   }
+  ]
  },
  {
   "n": 36,
@@ -11721,11 +11795,16 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/155%20Come%20PB.mp3",
-   "e": 155,
-   "t": "Come!"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/36-beat-en.mp3"
+   },
+   {
+    "k": "sung",
+    "u": "audio/36-sung.mp3"
+   }
+  ]
  },
  {
   "n": 37,
@@ -12048,7 +12127,13 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/37-sung.mp3"
+   }
+  ]
  },
  {
   "n": 38,
@@ -13863,11 +13948,16 @@
    }
   ],
   "capo": 2,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/167%20If%20I%20Could%20See%20PB.mp3",
-   "e": 167,
-   "t": "If I Could See"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/42-beat-en.mp3"
+   },
+   {
+    "k": "sung",
+    "u": "audio/42-sung.mp3"
+   }
+  ]
  },
  {
   "n": 43,
@@ -14384,11 +14474,16 @@
    }
   ],
   "capo": 2,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/158%20I%20Can%20Do%20All%20Things%20PB.mp3",
-   "e": 158,
-   "t": "I Can Do All Things"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/44-beat-en.mp3"
+   },
+   {
+    "k": "sung",
+    "u": "audio/44-sung.mp3"
+   }
+  ]
  },
  {
   "n": 45,
@@ -14538,7 +14633,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/45-sung.mp3"
+   }
+  ]
  },
  {
   "n": 46,
@@ -16288,7 +16389,13 @@
     ]
    }
   ],
-  "capo": 5
+  "capo": 5,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/50-sung.mp3"
+   }
+  ]
  },
  {
   "n": 51,
@@ -18223,7 +18330,13 @@
     ]
    }
   ],
-  "capo": 5
+  "capo": 5,
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/55-beat.mp3"
+   }
+  ]
  },
  {
   "n": 56,
@@ -18932,7 +19045,17 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/58-beat.mp3"
+   },
+   {
+    "k": "sung",
+    "u": "audio/58-sung.mp3"
+   }
+  ]
  },
  {
   "n": 59,
@@ -19648,7 +19771,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/59-sung.mp3"
+   }
+  ]
  },
  {
   "n": 60,
@@ -19792,7 +19921,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/60-sung.mp3"
+   }
+  ]
  },
  {
   "n": 61,
@@ -20385,7 +20520,17 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/61-beat.mp3"
+   },
+   {
+    "k": "sung",
+    "u": "audio/61-sung.mp3"
+   }
+  ]
  },
  {
   "n": 62,
@@ -20906,11 +21051,12 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/108%20Faith%20PB.mp3",
-   "e": 108,
-   "t": "Faith"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/62-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 63,
@@ -21258,11 +21404,12 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/100%20Portray%20PB.mp3",
-   "e": 100,
-   "t": "Portray"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/63-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 64,
@@ -21625,11 +21772,16 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/171%20Our%20God%20Is%20Real%20PB.mp3",
-   "e": 171,
-   "t": "Our God is Real"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/64-beat-en.mp3"
+   },
+   {
+    "k": "sung",
+    "u": "audio/64-sung.mp3"
+   }
+  ]
  },
  {
   "n": 65,
@@ -22414,11 +22566,12 @@
    }
   ],
   "capo": 2,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/164%20Write%20Your%20Law%20PB.mp3",
-   "e": 164,
-   "t": "Write Your Law on My Heart"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/66-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 67,
@@ -23147,11 +23300,12 @@
    }
   ],
   "capo": 5,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/170%20Come%20As%20You%20Are%20PB.mp3",
-   "e": 170,
-   "t": "Come As You Are"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/68-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 69,
@@ -24105,11 +24259,12 @@
    }
   ],
   "capo": 2,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/96%20Be%20You%20Therefore%20Perfect%20PB.mp3",
-   "e": 96,
-   "t": "Be You Therefore Perfect"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/70-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 71,
@@ -24780,7 +24935,13 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/72-sung.mp3"
+   }
+  ]
  },
  {
   "n": 73,
@@ -25112,11 +25273,16 @@
    }
   ],
   "capo": 2,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/140%20We%20Have%20a%20Father%20PB.mp3",
-   "e": 140,
-   "t": "We Have a Father"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/73-beat-en.mp3"
+   },
+   {
+    "k": "sung",
+    "u": "audio/73-sung.mp3"
+   }
+  ]
  },
  {
   "n": 74,
@@ -26160,11 +26326,12 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/169%20Together%20PB.mp3",
-   "e": 169,
-   "t": "Together"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/76-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 77,
@@ -30283,11 +30450,12 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/168%20Born%20Again%20PB.mp3",
-   "e": 168,
-   "t": "Born Again"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/86-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 87,
@@ -31438,7 +31606,13 @@
     ]
    }
   ],
-  "capo": 3
+  "capo": 3,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/89-sung.mp3"
+   }
+  ]
  },
  {
   "n": 90,
@@ -32572,11 +32746,12 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/165%20Treasure%20PB.mp3",
-   "e": 165,
-   "t": "Treasure"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/92-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 93,
@@ -35280,11 +35455,16 @@
    }
   ],
   "capo": 5,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/82%20I%20Am%20PB.mp3",
-   "e": 82,
-   "t": "I Am"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/101-beat-en.mp3"
+   },
+   {
+    "k": "sung",
+    "u": "audio/101-sung.mp3"
+   }
+  ]
  },
  {
   "n": 102,
@@ -35476,7 +35656,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/102-sung.mp3"
+   }
+  ]
  },
  {
   "n": 103,
@@ -36564,11 +36750,12 @@
    }
   ],
   "capo": 3,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/39%20Count%20Your%20Blessings%20PB.mp3",
-   "e": 39,
-   "t": "Count Your Blessings"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/106-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 107,
@@ -40728,7 +40915,13 @@
     ]
    }
   ],
-  "capo": 5
+  "capo": 5,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/121-sung.mp3"
+   }
+  ]
  },
  {
   "n": 122,
@@ -41052,7 +41245,13 @@
     ]
    }
   ],
-  "capo": 2
+  "capo": 2,
+  "tr": [
+   {
+    "k": "sung",
+    "u": "audio/123-sung.mp3"
+   }
+  ]
  },
  {
   "n": 124,
@@ -48816,11 +49015,12 @@
    }
   ],
   "capo": 2,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/156%20Love%20Holds%20PB.mp3",
-   "e": 156,
-   "t": "Love Holds"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/162-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 163,
@@ -51698,11 +51898,12 @@
    }
   ],
   "capo": 2,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/113%20Something%20Worth%20Giving%20PB.mp3",
-   "e": 113,
-   "t": "Something Worth Giving"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/169-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 170,
@@ -52291,11 +52492,12 @@
    }
   ],
   "capo": 2,
-  "au": {
-   "u": "https://members.sabbath-rest-advent.org/files/assets/playbacks/10%20You%20Are%20His%20PB.mp3",
-   "e": 10,
-   "t": "You Are His"
-  }
+  "tr": [
+   {
+    "k": "beat",
+    "u": "audio/171-beat-en.mp3"
+   }
+  ]
  },
  {
   "n": 172,

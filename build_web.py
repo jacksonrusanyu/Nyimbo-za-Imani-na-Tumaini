@@ -154,12 +154,26 @@ def main():
             chs = [place_chords(l, bl) for l in blk['ln']]
             total += len(blk['ln']); withc += sum(1 for c in chs if c)
             if any(chs): blk['ch'] = chs
-    # English recordings (audio.json: Swahili number -> English song mp3 from the English songbook site)
-    ap = os.path.join(HERE, 'audio.json')
-    au = {a['n']: a for a in json.load(open(ap, encoding='utf-8'))} if os.path.exists(ap) else {}
+    # Music tracks shown under the song title:
+    #   'beat' = music without words (sing along), 'sung' = the song already sung in Swahili.
+    #   audio_sw.json: Swahili recordings kept in WEB/audio/ (made by _tools/add_swahili_mp3s.py)
+    #   audio.json:    English instrumental tracks (streamed from the English songbook site) - used only
+    #                  when there is no Swahili beat for that song.
+    def jload(name):
+        p = os.path.join(HERE, name)
+        return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else []
+    sw_tracks, en_beats = {}, {a['n']: a for a in jload('audio.json')}
+    for a in jload('audio_sw.json'):
+        sw_tracks.setdefault(a['n'], {})[a['kind']] = a['file']
     for s in songs:
-        a = au.get(s['n'])
-        if a: s['au'] = {'u': a['url'], 'e': a['en'], 't': a['title']}
+        tr = []
+        sw = sw_tracks.get(s['n'], {})
+        if 'beat' in sw: tr.append({'k': 'beat', 'u': sw['beat']})
+        elif s['n'] in en_beats:                     # English instrumental: local copy if made by _tools/add_english_beats.py
+            loc = f"audio/{s['n']}-beat-en.mp3"
+            tr.append({'k': 'beat', 'u': loc if os.path.exists(os.path.join(HERE, loc)) else en_beats[s['n']]['url']})
+        if 'sung' in sw: tr.append({'k': 'sung', 'u': sw['sung']})
+        if tr: s['tr'] = tr
     nums = [s['n'] for s in songs]
     dup = sorted(set(n for n in nums if nums.count(n) > 1))
     json.dump(songs, open(os.path.join(HERE, 'songs_web.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -168,7 +182,8 @@ def main():
     open(os.path.join(HERE, 'index.html'), 'w', encoding='utf-8').write(tpl.replace('/*__DATA__*/[]', data))
     print('index.html written:', len(songs), 'songs from', os.path.basename(DOCX))
     print('lyric lines with chords:', withc, 'of', total)
-    print('songs with English audio:', sum(1 for s in songs if s.get('au')))
+    print('songs with music:', sum(1 for s in songs if any(t['k'] == 'beat' for t in s.get('tr', []))),
+          '| songs sung in Swahili:', sum(1 for s in songs if any(t['k'] == 'sung' for t in s.get('tr', []))))
     if dup: print('WARNING - song numbers used twice in the Word file:', dup)
     missing = [n for n in range(1, max(nums) + 1) if n not in nums]
     if missing: print('Note - numbers not found in the Word file:', missing)
