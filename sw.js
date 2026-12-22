@@ -1,4 +1,4 @@
-const C='nyimbo-v33';
+const C='nyimbo-v34';
 const A='nyimbo-audio';   // music saved by the page after the first play - never deleted on update
 const FILES=['./','index.html','manifest.webmanifest','cover-eagle.jpg','icon-192.png','apple-touch-icon.png','icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
