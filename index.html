@@ -302,14 +302,14 @@ window.addEventListener('hashchange',show);window.addEventListener('popstate',sh
  if(route()!==null&&!(history.state&&history.state.fromList)){var h0=location.hash;history.replaceState(null,'',location.pathname+location.search);history.pushState({fromList:true},'',h0)}
  applyTheme();applyFs();show();
  /* Update button: compares this page's version (VER, put in by build_web.py) with sw.js online. */
-var VER=39,upT,upLast=0;
+var VER=40,upT,upLast=0;
 function upShow(m,btn){clearTimeout(upT);$('upmsg').textContent=m;$('upgo').hidden=!btn;$('upbar').hidden=false;if(!btn)upT=setTimeout(function(){$('upbar').hidden=true},4500)}
 function upOnline(){return fetch('sw.js?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var m=/nyimbo-v(\d+)/.exec(t);if(!m)throw 0;return +m[1]})}
 function upAuto(){if(!/^https?:/.test(location.protocol)||Date.now()-upLast<6e5)return;upLast=Date.now();upOnline().then(function(v){if(v>VER)upShow('Toleo jipya lipo.',true)}).catch(function(){})}
 function upNow(){
  upShow('Inatafuta toleo jipya\u2026');
  upOnline().then(function(v){
-  if(v<=VER)return upShow('Tayari una toleo jipya kabisa (v'+VER+').');
+  if(v<=VER)return upShow('Tayari una toleo jipya.');
   upShow('Inasasisha\u2026');
   return fetch(location.pathname,{cache:'reload'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
    var m=/var VER=(\d+)/.exec(t);
