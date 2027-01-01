@@ -100,12 +100,14 @@ article h1 .n{color:var(--acc);margin-right:.35em}
 #iosSheet b{white-space:nowrap}
 #iosSheet .ok{margin-top:14px;width:100%;border:0;border-radius:12px;padding:13px;background:var(--acc);color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
 #iosSheet .warn{background:var(--accsoft);border-radius:10px;padding:10px 12px;font-size:.92rem;margin:0 0 12px}
-@media print{header,.nav,.hint{display:none}body{background:#fff}}
+.upbar{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;max-width:520px;margin:0 auto;display:flex;align-items:center;gap:12px;background:#3a342a;color:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:.95rem}.upbar[hidden]{display:none}.upbar span{flex:1}.upbar button{font:inherit;font-weight:700;background:#f3ecdc;color:#3a342a;border:0;border-radius:10px;padding:9px 14px}
+@media print{.upbar,header,.nav,.hint{display:none}body{background:#fff}}
 </style>
 </head>
 <body>
 <header>
  <div class="bar"><button class="back" id="back" aria-label="Rudi kwenye orodha">&#8592;</button><div class="brand" id="brand">Nyimbo za Imani na Tumaini</div>
+  <button class="chip" id="updBtn" aria-label="Sasisha programu" title="Sasisha" style="flex:none">&#8635;</button>
   <button class="chip" id="installBtn" hidden style="background:#f3ecdc;border-color:#f3ecdc;color:#3a342a;font-weight:700">&#11015; Install</button>
   <button class="chip" id="themeBtn" aria-label="Badilisha rangi">&#9680;</button></div>
  <div class="tools">
@@ -115,6 +117,7 @@ article h1 .n{color:var(--acc);margin-right:.35em}
   <span class="fsz"><button class="chip" id="smaller" aria-label="Punguza herufi">A-</button><button class="chip" id="bigger" aria-label="Ongeza herufi">A+</button></span>
  </div>
 </header>
+<div class="upbar" id="upbar" role="status" hidden><span id="upmsg"></span><button id="upgo" type="button">Sasisha</button></div>
 <main id="app"></main>
 <div id="iosSheet" hidden role="dialog" aria-modal="true" aria-labelledby="iosT"><div class="box">
  <h3 id="iosT">Weka app kwenye iPhone</h3>
@@ -298,7 +301,24 @@ window.addEventListener('hashchange',show);window.addEventListener('popstate',sh
  };
  if(route()!==null&&!(history.state&&history.state.fromList)){var h0=location.hash;history.replaceState(null,'',location.pathname+location.search);history.pushState({fromList:true},'',h0)}
  applyTheme();applyFs();show();
- if('serviceWorker' in navigator&&/^https?:/.test(location.protocol)){navigator.serviceWorker.register('sw.js').catch(function(){})}
+ /* Update button: compares this page's version (VER, put in by build_web.py) with sw.js online. */
+var VER=39,upT,upLast=0;
+function upShow(m,btn){clearTimeout(upT);$('upmsg').textContent=m;$('upgo').hidden=!btn;$('upbar').hidden=false;if(!btn)upT=setTimeout(function(){$('upbar').hidden=true},4500)}
+function upOnline(){return fetch('sw.js?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var m=/nyimbo-v(\d+)/.exec(t);if(!m)throw 0;return +m[1]})}
+function upAuto(){if(!/^https?:/.test(location.protocol)||Date.now()-upLast<6e5)return;upLast=Date.now();upOnline().then(function(v){if(v>VER)upShow('Toleo jipya lipo.',true)}).catch(function(){})}
+function upNow(){
+ upShow('Inatafuta toleo jipya\u2026');
+ upOnline().then(function(v){
+  if(v<=VER)return upShow('Tayari una toleo jipya kabisa (v'+VER+').');
+  upShow('Inasasisha\u2026');
+  return fetch(location.pathname,{cache:'reload'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+   var m=/var VER=(\d+)/.exec(t);
+   if(!m||+m[1]<=VER)return upShow('Toleo jipya linaandaliwa. Jaribu tena baada ya dakika 10.');
+   location.reload()})
+ }).catch(function(){upShow('Imeshindikana. Washa intaneti kisha jaribu tena.')})}
+$('updBtn').onclick=upNow;$('upgo').onclick=upNow;
+setTimeout(upAuto,2500);document.addEventListener('visibilitychange',function(){if(!document.hidden)upAuto()});
+if('serviceWorker' in navigator&&/^https?:/.test(location.protocol)){navigator.serviceWorker.register('sw.js').catch(function(){})}
 })();
 </script>
 </body>
